@@ -397,3 +397,8 @@
     text-align: center;
   }
 }
+
+/* Design: Submission Form matches the width of View Problem Statement */
+.ps-cards--single .ps-card-cta {
+  align-self: stretch;
+}
