@@ -31,15 +31,14 @@
     <link href="/css/base_hamburger.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_mobile.css" type="text/css" rel="stylesheet" />
     <link href="/css/fix_header.css" type="text/css" rel="stylesheet" />
-    <link href="/css/development.css" type="text/css" rel="stylesheet" />
-    <link href="/css/development_mobile.css" type="text/css" rel="stylesheet" />
-    <link href="/css/development_mobile.css" type="text/css" rel="stylesheet" />
+    <link href="/css/problem_statements.css" type="text/css" rel="stylesheet" />
 
     <!--Javascript-->
     <script type="text/javascript" src="/js/notifications.js"></script>
     <script type="text/javascript" src="/js/base_hamburger.js"></script>
     <script type="text/javascript" src="/js/fix_header.js"></script>
     <script type="text/javascript" src="/js/toggle_overlay.js"></script>
+    <script type="text/javascript" src="/js/card_spotlight.js" defer></script>
 
     <!--Development mode, live reload-->
     <!-- <script type="text/javascript" src="http://livejs.com/live.js"></script> -->
@@ -210,71 +209,50 @@
       </div>
     </nav>
     <div id="overlay" onclick="hideOverlay()"></div>
-    <main class="development design-page">
-      <section class="page-heading-background">
-        <h1 class="page-heading">
-          <div class="heading-text">DESIGN PROBLEM STATEMENTS</div>
-        </h1>
-      </section>
-      
-      <section class="cards-section">
-        <div class="cards-container">
-      
-          <!-- FIRST YEAR CARD -->
-          <div class="design-card gold-card">
-            <div class="card-header">
-            <h2 class="card-title1">FIRST YEAR STUDENTS</h2>
-            </div>
-            <div class="card-body">
-            <p class="card-text1">
-				Create a mythology-inspired digital experience that feels simple, welcoming, and premium, pulling users in with story-driven design and guiding them smoothly from curiosity to action.              </p>
-            </div>
-            <div class="card-footer">
-              <strong class="card-deadline">Deadline - 7 February, 2026 11:59 PM</strong>
-              <a href="https://www.notion.so/Recruitment-Assignment-1Y-Design-2f3aa0bee6e3802fa8fac0620454443e?showMoveTo=true&saveParent=true"
-               target="_blank" class="card-link1">
-              View Problem Statement
-            </a>
-              <a href="https://channeli.in/forminator/forms/82/fill" target="_blank">
-              <button class="submit-button1">Participation Form</button>
-            </a>
-            </div>
-            <img src="/assets/des/orange.svg" class="card-art">
-            <img src="/assets/des/des.svg" class="card-art">
+    <main class="ps-page">
+      <section class="ps-section" aria-labelledby="ps-heading">
+        <div class="ps-container">
+          <h1 class="ps-heading" id="ps-heading">Design<br />Problem Statements</h1>
+          <div class="ps-cards">
+            <article class="ps-card ps-card--gold has-spotlight">
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <div class="ps-card-top">
+                <h2 class="ps-card-title">First Year Students</h2>
+                <p class="ps-card-text">Create a mythology-inspired digital experience that feels simple, welcoming, and premium, pulling users in with story-driven design and guiding them smoothly from curiosity to action.</p>
+              </div>
+              <div class="ps-card-bottom">
+                <img class="ps-card-emblem" src="/assets/design2027/first-year-emblem.png" alt="Armoured gauntlet crackling with green energy" width="320" height="320" loading="lazy" />
+                <div class="ps-card-actions">
+                  <p class="ps-card-deadline">Deadline - 7 February,<br />2026 11:59 PM</p>
+                  <a class="ps-card-link" href="https://www.notion.so/Recruitment-Assignment-1Y-Design-2f3aa0bee6e3802fa8fac0620454443e?showMoveTo=true&amp;saveParent=true" target="_blank" rel="noopener">View Problem Statement</a>
+                  <a class="site-cta-button ps-card-cta" href="https://channeli.in/forminator/forms/82/fill" target="_blank" rel="noopener">Participation Form</a>
+                </div>
+              </div>
+            </article>
+            <article class="ps-card ps-card--green has-spotlight">
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <div class="ps-card-top">
+                <h2 class="ps-card-title">Second Year Students</h2>
+                <p class="ps-card-text">Create a digital experience that feels simple, welcoming, and premium, pulling users in with story-driven design and guiding them smoothly from curiosity to action.</p>
+              </div>
+              <div class="ps-card-bottom">
+                <img class="ps-card-emblem" src="/assets/design2027/second-year-emblem.png" alt="Golden hourglass with glowing green sands" width="320" height="320" loading="lazy" />
+                <div class="ps-card-actions">
+                  <p class="ps-card-deadline">Deadline - 7 February,<br />2026 11:59 PM</p>
+                  <a class="ps-card-link" href="https://www.notion.so/Recruitment-Assignment-2Y-Design-2c8380e0468881f0b70adbb4035b1b91?source=copy_link" target="_blank" rel="noopener">View Problem Statement</a>
+                  <a class="site-cta-button ps-card-cta" href="https://channeli.in/forminator/forms/82/fill" target="_blank" rel="noopener">Participation Form</a>
+                </div>
+              </div>
+            </article>
           </div>
-      
-          <!-- SECOND YEAR CARD -->
-          <div class="design-card rust-card">
-            <div class="card-header">
-            <h2 class="card-title2">SECOND YEAR STUDENTS</h2>
-            </div>
-            <div class="card-body">
-            <p class="card-text2">
-				Create a digital experience that feels simple, welcoming, and premium, pulling users in with story-driven design and guiding them smoothly from curiosity to action.
-            </p>
-            </div>
-            <div class="card-footer">
-              <strong class="card-deadline">Deadline - 7 February, 2026 11:59 PM</strong>
-              <a href="https://www.notion.so/Recruitment-Assignment-2Y-Design-2c8380e0468881f0b70adbb4035b1b91?source=copy_link"
-               target="_blank" class="card-link2">
-              View Problem Statement
+          <div class="discord-cta">
+            <a href="https://discord.gg/md6pZuBE7j" target="_blank" rel="noopener" class="discord-join-button" onclick="ga('send', 'social', 'Discord', 'join', 'https://discord.gg/md6pZuBE7j');">
+              <img src="/assets/icons/chat.svg" alt="" class="discord-button-icon" width="16" height="16" />
+              Join Discord
             </a>
-              <a href="https://channeli.in/forminator/forms/82/fill" target="_blank">
-              <button class="submit-button2">Participation Form</button>
-            </a>
-            </div>
-            <img src="/assets/des/des2.svg" class="card-art">
           </div>
-      
         </div>
       </section>
-      
-      <div class="discord-cta">
-        <a href="https://discord.gg/md6pZuBE7j" target="_blank" rel="noopener" class="discord-join-button" onclick="ga('send', 'social', 'Discord', 'join', 'https://discord.gg/md6pZuBE7j');">
-          <img src="/assets/social_icons_2027/discord.svg" alt="" class="discord-button-icon" width="16" height="16" />
-          Join Discord
-        </a>
-      </div>
     </main>
     <footer class="site-footer">
       <div class="site-footer-inner">

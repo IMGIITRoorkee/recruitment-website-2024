@@ -610,3 +610,35 @@ nav.site-navbar > .site-container {
   height: 22px;
 }
 
+/* Cursor spotlight for cards (.about-card, .ps-card) — position set by js/card_spotlight.js */
+.has-spotlight {
+  --mx: 50%;
+  --my: 0%;
+}
+
+.has-spotlight > * {
+  position: relative;
+  z-index: 1;
+}
+
+.has-spotlight > .card-spotlight {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: radial-gradient(360px circle at var(--mx) var(--my), var(--glow, rgba(198, 165, 106, 0.18)), transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.has-spotlight:hover > .card-spotlight {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-spotlight > .card-spotlight {
+    display: none;
+  }
+}
+

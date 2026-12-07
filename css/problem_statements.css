@@ -1,0 +1,264 @@
+/* ---------- Design & Development: problem statement pages ---------- */
+.ps-section {
+  position: relative;
+  padding: 80px 128px;
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 0%, rgba(35, 77, 64, 0.16) 0%, rgba(35, 77, 64, 0) 100%),
+    var(--color-bg);
+}
+
+.ps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.ps-heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 84px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.ps-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* Card */
+.ps-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 33px;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ps-card::before,
+.ps-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 12px;
+  height: 12px;
+  border: 0 solid currentColor;
+  border-top-width: 2px;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.ps-card::before {
+  left: 0;
+  border-left-width: 2px;
+  border-top-left-radius: 2px;
+}
+
+.ps-card::after {
+  right: 0;
+  border-right-width: 2px;
+  border-top-right-radius: 2px;
+}
+
+.ps-card--gold {
+  --glow: rgba(198, 165, 106, 0.18);
+  border-color: rgba(198, 165, 106, 0.7);
+  color: var(--color-gold);
+}
+
+.ps-card--green {
+  --glow: rgba(46, 140, 108, 0.22);
+  border-color: var(--color-green);
+  color: var(--color-green);
+}
+
+.ps-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.8), 0 0 32px -8px var(--glow);
+}
+
+.ps-card--gold:hover { border-color: var(--color-gold); }
+.ps-card--green:hover { border-color: #2e8c6c; }
+
+.ps-card:hover::before,
+.ps-card:hover::after {
+  width: 28px;
+  height: 28px;
+}
+
+.ps-card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ps-card-title {
+  margin: 0;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: 1.25px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.ps-card-text {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--color-text);
+}
+
+.ps-card-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+.ps-card-emblem {
+  flex-shrink: 0;
+  display: block;
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  opacity: 0.95;
+  transition: transform 0.4s ease;
+}
+
+.ps-card:hover .ps-card-emblem {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+.ps-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  text-align: right;
+}
+
+.ps-card-deadline {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-text);
+}
+
+.ps-card-link {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  color: var(--color-gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.ps-card-link:hover {
+  color: #e2c48a;
+}
+
+.ps-card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* Join Discord sits inside the page container here */
+.ps-container .discord-cta {
+  padding: 8px 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-card,
+  .ps-card::before,
+  .ps-card::after,
+  .ps-card-emblem {
+    transition: none;
+  }
+  .ps-card:hover,
+  .ps-card:hover .ps-card-emblem {
+    transform: none;
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+  .ps-section {
+    padding: 64px 24px;
+  }
+  .ps-container {
+    padding: 0;
+  }
+  .ps-heading {
+    font-size: 64px;
+    line-height: 68px;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .ps-cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .ps-section {
+    padding: 48px 16px 56px;
+  }
+  .ps-container {
+    gap: 32px;
+  }
+  .ps-heading {
+    font-size: 44px;
+    line-height: 48px;
+    letter-spacing: 1.5px;
+  }
+  .ps-card {
+    gap: 24px;
+    padding: 25px 21px;
+  }
+  .ps-card-title {
+    font-size: 32px;
+    line-height: 36px;
+  }
+  .ps-card-text {
+    font-size: 15px;
+    line-height: 24px;
+  }
+  .ps-card-emblem {
+    width: 96px;
+    height: 96px;
+  }
+  .ps-card-deadline {
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
