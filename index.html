@@ -7,14 +7,14 @@
     <!--Meta tags for social sites, because we know how to use them-->
     <!-- Themes -->
     <!-- Chrome, Firefox OS and Opera -->
-    <meta name="theme-color" content="#293B52" />
+    <meta name="theme-color" content="#101214" />
     <!-- Windows Phone -->
-    <meta name="msapplication-navbutton-color" content="#293B52" />
+    <meta name="msapplication-navbutton-color" content="#101214" />
     <!-- iOS Safari -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="#293B52" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#101214" />
 
     <!-- Facebook -->
-    <meta property="og:title" content="IMG Recruitment 2026" />
+    <meta property="og:title" content="IMG Recruitment 2027" />
     <meta property="og:type" content="Recruitment" />
     <meta
       property="og:image"
@@ -48,7 +48,7 @@
       name="twitter:image"
       content="https://hello.channeli.in/assets/meta_thumbnail.png"
     />
-    <meta name="twitter:title" content="IMG Recruitment 2026" />
+    <meta name="twitter:title" content="IMG Recruitment 2027" />
     <meta name="twitter:url" content="https://hello.channeli.in" />
     <meta
       name="twitter:description"
@@ -56,8 +56,8 @@
     designers who have a desire to learn and grow. Read more about the recruitment process, assignments and our 
     beloved culture on this website."
     />
-    <title>IMG Recruitment 2026</title>
-    <link rel="icon" href="/assets/IMG.png" type="image/ico" />
+    <title>IMG Recruitment 2027</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!--Imports-->
@@ -75,12 +75,12 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 
     <!--Stylesheets-->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link href="/css/base.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_hamburger.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_mobile.css" type="text/css" rel="stylesheet" />
     <link href="/css/fix_header.css" type="text/css" rel="stylesheet" />
     <link href="/css/index.css" type="text/css" rel="stylesheet" />
-    <link href="/css/index_mobile.css" type="text/css" rel="stylesheet" />
     <link href="/css/timeline.css" type="text/css" rel="stylesheet" />
     <link href="/css/timeline_mobile.css" type="text/css" rel="stylesheet" />
 
@@ -88,8 +88,9 @@
     <script type="text/javascript" src="/js/notifications.js"></script>
     <script type="text/javascript" src="/js/base_hamburger.js"></script>
     <script type="text/javascript" src="/js/fix_header.js"></script>
+    <script type="text/javascript" src="/js/reveal.js"></script>
+    <script type="text/javascript" src="/js/timeline_progress.js" defer></script>
     <script type="text/javascript" src="/js/toggle_overlay.js"></script>
-    <script type="text/javascript" src="/js/audio.js"></script>
 
     <!--Development mode, live reload-->
     <!-- <script type="text/javascript" src="http://livejs.com/live.js"></script> -->
@@ -138,11 +139,10 @@
         <div class="site-navbar-wrapper">
           <div>
             <a href="/" class="site-home-link">
-              <img src="/assets/img-batman-logo.png" class="site-logo" alt="IMG logo" />
+              <img src="/assets/img-logo-gold.svg" class="site-logo" alt="IMG logo" />
               <div class="site-logo-text">
-                Recruitment
-                <br />
-                2026
+                <span class="site-logo-title">Recruitment 2027</span>
+                <span class="site-logo-subtitle">IIT Roorkee</span>
               </div>
             </a>
           </div>
@@ -194,419 +194,287 @@
     </nav>
     <div id="overlay" onclick="hideOverlay()"></div>
     <main class="home">
-      <section class="coloured-container">
-        <div class="site-container">
-          <div class="main-container">
-            <div class="illustration-container">
-              <img
-                class="illustration-container-image"
-                src="/assets/home2025/greek.svg"
-              />
+      <section class="hero">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <div class="hero-kicker">
+              <span class="hero-status">
+                <span class="hero-status-dot" aria-hidden="true"></span>
+                Marvel: The Multiverse is calling
+              </span>
             </div>
-            <div class="design-information-container">
-              <h1 class="main-page-heading">
-                <div class="heading-background-box"></div>
-                <div class="heading-text">DESIGN</div>
-              </h1>
-              <div class="heading-information">
-					Join us in shaping iconic digital experiences, where every interface and interaction is crafted to perfection. From
-					wireframes to final deployment, collaborate with developers to design intuitive, user-centric products that leave a
-					lasting impact.
-              </div>
-              <a href="/design/">
-                <button
-                  class="site-cta-button"
-                  onclick="ga('send', 'event', 'Inner Redirect', 'change page design', 'Redirect to Design');"
-                >
-                  How to Join?
-                </button>
-              </a>
+            <div class="hero-division">
+              <h1 class="hero-heading">Design</h1>
+              <p class="hero-text">
+                Join us in shaping iconic digital experiences, where every interface and interaction is crafted to
+                perfection. From wireframes to final deployment, collaborate with developers to design intuitive,
+                user-centric products that leave a lasting impact.
+              </p>
+              <a
+                href="/design/"
+                class="site-cta-button hero-cta"
+                onclick="ga('send', 'event', 'Inner Redirect', 'change page design', 'Redirect to Design');"
+              >How to Join?</a>
             </div>
-            <div class="development-information-container">
-              <h1 class="main-page-heading">
-                <div class="heading-background-box"></div>
-                <div class="heading-text">DEVELOPMENT</div>
-              </h1>
-              <div class="heading-information">
-                Join us to work on the development of the institute’s official
-                website and the campus’ omnipotent intranet portal, Channel-i,
-                all while exploring the recent technologies in a variety of
-                fields.
-
-              </div>
-              <a href="/development/">
-                <button
-                  class="site-cta-button"
-                  onclick="ga('send', 'event', 'Inner Redirect', 'change page development', 'Redirect to Development');"
-                >
-                  How to Join?
-                </button>
-              </a>
+            <div class="hero-division hero-division-divided">
+              <h2 class="hero-heading">Development</h2>
+              <p class="hero-text">
+                Join us to work on the development of the institute’s official website and the campus’ omnipotent
+                intranet portal, Channel-i, all while exploring the recent technologies in a variety of fields.
+              </p>
+              <a
+                href="/development/"
+                class="site-cta-button hero-cta"
+                onclick="ga('send', 'event', 'Inner Redirect', 'change page development', 'Redirect to Development');"
+              >How to Join?</a>
             </div>
+          </div>
+          <div class="hero-visual">
+            <img
+              class="hero-visual-image"
+              src="/assets/home2027/hero-hooded-sentinel.jpg"
+              alt="Hooded armoured sentinel in a green cloak before a glowing rune circle"
+              width="448"
+              height="496"
+            />
           </div>
         </div>
       </section>
-      <section class="timeline-container">
-        <div class="site-container">
-          <h1 class="main-page-heading timeline-heading">
-            <div class="heading-background-box"></div>
-            <div class="heading-text">TIMELINE</div>
-          </h1>
-          <div class="timeline-desktop">
-            <div class="upper-events">
-              <div class="upper-event" event="0">
-                <div class="event-illustration">
-                  <img src="/assets/home2025/greek1.svg" />
-                </div>
-                <div class="event-description">
-                  <div class="event-heading">Winter Assignment Released</div>
-                  <div class="event-date">12 December, 2025</div>
-                </div>
-              </div>
-              <div class="upper-event" event="2">
-                <div class="event-illustration">
-                  <img src="/assets/home2025/greek6.svg" />
-                </div>
-                <div class="event-description">
-                  <div class="event-heading">Recruitment Talk</div>
-                  <div class="event-date">22 January, 2026</div>
-                </div>
-              </div>
-              <div class="upper-event" event="4">
-                <div class="event-illustration">
-                  <img src="/assets/home2025/greek5.svg" />
-                </div>
-                <div class="event-description">
-                  <div class="event-heading">Interviews</div>
-                  <div class="event-date">To be announced</div>
-                </div>
-              </div>
-            </div>
-            <div class="middle-line">
-              <div class="compeleted" style="width: 50%;"></div>
-              <div class="left" style="width: 50%;"></div>
-            </div>
-            <div class="lower-events">
-              <div class="lower-event" event="1">
-                <div class="event-illustration">
-                  <img src="/assets/home2025/greek5.svg" />
-                </div>
-                <div class="event-description">
-                  <div class="event-heading">Winter Assignment Submission</div>
-                  <div class="event-date">10 January, 2026</div>
-                </div>
-              </div>
-              <div class="lower-event" event="3">
-                <div class="event-illustration">
-                  <img src="/assets/home2025/greek1.svg" />
-                </div>
-                <div class="event-description">
-                  <div class="event-heading">Recruitment Test</div>
-                  <div class="event-date">15 February, 2026</div>
-                </div>
-              </div>
-              <div class="lower-event" event="5">
-                <div class="event-illustration">
-                  <img src="/assets/home2025/greek6.svg" />
-                </div>
-                <div class="event-description">
-                  <div class="event-heading">Results Declared</div>
-                  <div class="event-date">To be announced</div>
-                </div>
-              </div>
+      <section class="timeline-section" aria-labelledby="timeline-heading">
+        <div class="tl-inner">
+          <div class="tl-header">
+            <h2 class="tl-heading" id="timeline-heading">Timeline</h2>
+            <div class="tl-status">
+              <span class="tl-pill tl-pill--live"><span class="tl-pill-dot" aria-hidden="true"></span>Phase 01 live</span>
+              <span class="tl-pill tl-pill--next">Deadline: 5 Jan, 11:59 PM</span>
             </div>
           </div>
-          <div class="timeline-mobile">
-            <div>
-              <div class="event-description-mobile">
-                <div class="event-heading-mobile">Winter Assignment Released</div>
-                <div class="event-date-mobile">12 December, 2025</div>
+          <ol class="tl-track">
+            <li class="tl-stage tl-stage--left is-active" aria-current="step">
+              <article class="tl-card">
+                <header class="tl-card-header">
+                  <span class="tl-card-stage">Stage 01</span>
+                  <span class="tl-badge tl-badge--active">Active</span>
+                </header>
+                <h3 class="tl-card-title">Winter Assignment Released</h3>
+                <p class="tl-card-text">Assignments deployed across Design &amp; Development divisions.</p>
+                <p class="tl-card-date">7 December, 2026</p>
+              </article>
+              <div class="tl-node" aria-hidden="true">
+                <span class="tl-connector"></span>
+                <span class="tl-medallion">
+                  <img src="/assets/home2027/timeline/01-armored-mask.jpg" alt="" width="256" height="256" loading="lazy" />
+                </span>
               </div>
-            </div>
-            <!-- <div class="event-complete"></div> -->
-            <div class="event-ongoing"></div>
-            <div>
-              <div class="event-description-mobile">
-                <div class="event-heading-mobile">Winter Assignment Submission</div>
-                <div class="event-date-mobile">10 January, 2026</div>
+            </li>
+            <li class="tl-stage tl-stage--right is-next">
+              <article class="tl-card">
+                <header class="tl-card-header">
+                  <span class="tl-card-stage">Stage 02</span>
+                  <span class="tl-badge tl-badge--upcoming">Upcoming</span>
+                </header>
+                <h3 class="tl-card-title">Winter Assignment Submission</h3>
+                <p class="tl-card-text">Lock in your submission before the portal closes.</p>
+                <p class="tl-card-date">5 January, 2027 · 11:59 PM</p>
+              </article>
+              <div class="tl-node" aria-hidden="true">
+                <span class="tl-connector"></span>
+                <span class="tl-medallion">
+                  <img src="/assets/home2027/timeline/02-multiverse-rift.jpg" alt="" width="256" height="256" loading="lazy" />
+                </span>
               </div>
-            </div>
-            <!-- <div class="event-complete"></div> -->
-            <div class="event-ongoing"></div>
-            <div>
-              <div class="event-description-mobile">
-                <div class="event-heading-mobile">
-                  Recruitment Talk
-                </div>
-                <div class="event-date-mobile">22 January, 2026</div>
+            </li>
+            <li class="tl-stage tl-stage--left">
+              <article class="tl-card">
+                <header class="tl-card-header">
+                  <span class="tl-card-stage">Stage 03</span>
+                  <span class="tl-badge tl-badge--neutral">Scheduled</span>
+                </header>
+                <h3 class="tl-card-title">Recruitment Talk</h3>
+                <p class="tl-card-text">Enter the mission briefing room at IIT Roorkee.</p>
+                <p class="tl-card-date tl-card-date--tba">To be announced</p>
+              </article>
+              <div class="tl-node" aria-hidden="true">
+                <span class="tl-connector"></span>
+                <span class="tl-medallion">
+                  <img src="/assets/home2027/timeline/03-citadel-spire.jpg" alt="" width="256" height="256" loading="lazy" />
+                </span>
               </div>
-            </div>
-            <!-- <div class="event-ongoing"></div> -->
-            <div class="event-connect"></div>
-            <div>
-              <div class="event-description-mobile">
-                <div class="event-heading-mobile">Recruitment Test</div>
-                <div class="event-date-mobile">15 February, 2026</div>
+            </li>
+            <li class="tl-stage tl-stage--right">
+              <article class="tl-card">
+                <header class="tl-card-header">
+                  <span class="tl-card-stage">Stage 04</span>
+                  <span class="tl-badge tl-badge--neutral">Scheduled</span>
+                </header>
+                <h3 class="tl-card-title">Recruitment Test</h3>
+                <p class="tl-card-text">Prove your craft and problem-solving under pressure.</p>
+                <p class="tl-card-date tl-card-date--tba">To be announced</p>
+              </article>
+              <div class="tl-node" aria-hidden="true">
+                <span class="tl-connector"></span>
+                <span class="tl-medallion">
+                  <img src="/assets/home2027/timeline/04-arcane-core.jpg" alt="" width="256" height="256" loading="lazy" />
+                </span>
               </div>
-            </div>
-            <div class="event-connect"></div>
-            <div>
-              <div class="event-description-mobile">
-                <div class="event-heading-mobile">Interviews</div>
-                <div class="event-date-mobile">To be announced soon</div>
+            </li>
+            <li class="tl-stage tl-stage--left">
+              <article class="tl-card">
+                <header class="tl-card-header">
+                  <span class="tl-card-stage">Stage 05</span>
+                  <span class="tl-badge tl-badge--neutral">Classified</span>
+                </header>
+                <h3 class="tl-card-title">Interviews</h3>
+                <p class="tl-card-text">One-on-one technical and design evaluation with IMG.</p>
+                <p class="tl-card-date tl-card-date--tba">To be announced</p>
+              </article>
+              <div class="tl-node" aria-hidden="true">
+                <span class="tl-connector"></span>
+                <span class="tl-medallion">
+                  <img src="/assets/home2027/timeline/05-cloaked-council.jpg" alt="" width="256" height="256" loading="lazy" />
+                </span>
               </div>
-            </div>
-            <div class="event-connect"></div>
-            <div>
-              <div class="event-description-mobile">
-                <div class="event-heading-mobile">Results declared</div>
-                <div class="event-date-mobile">To be announced soon</div>
+            </li>
+            <li class="tl-stage tl-stage--right">
+              <article class="tl-card">
+                <header class="tl-card-header">
+                  <span class="tl-card-stage">Stage 06</span>
+                  <span class="tl-badge tl-badge--neutral">Final</span>
+                </header>
+                <h3 class="tl-card-title">Results Declared</h3>
+                <p class="tl-card-text">The new IMG roster is forged for 2027.</p>
+                <p class="tl-card-date tl-card-date--tba">To be announced</p>
+              </article>
+              <div class="tl-node" aria-hidden="true">
+                <span class="tl-connector"></span>
+                <span class="tl-medallion">
+                  <img src="/assets/home2027/timeline/06-crown-crest.jpg" alt="" width="256" height="256" loading="lazy" />
+                </span>
               </div>
-            </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="why-img-section" aria-labelledby="why-img-heading">
+        <div class="why-img-inner">
+          <div class="why-img-content">
+            <h2 class="why-img-heading" id="why-img-heading">Why IMG?</h2>
+            <p class="why-img-text">
+              IMG is where you can get to meet, learn from, work with and hopefully, become one of the best developers
+              or designers of the IIT Roorkee campus (at least). With the near-infinite resources at your disposal,
+              unleash the tech beast in you and explore almost any field ‘under expert supervision’.
+            </p>
+            <a
+              href="/about_us/"
+              class="site-cta-button why-img-cta"
+              onclick="ga('send', 'event', 'Inner Redirect', 'change page about us', 'Redirect to About us');"
+            >Know More</a>
+          </div>
+          <div class="why-img-visual">
+            <img
+              class="why-img-image"
+              src="/assets/home2027/why-img-citadel.jpg"
+              alt="Gothic fortress with a tech spire glowing emerald under a dark sky"
+              width="824"
+              height="616"
+              loading="lazy"
+            />
           </div>
         </div>
       </section>
-      <section class="why-img-section">
-        <div class="site-container">
-          <div class="why-img-wrapper">
-            <div class="why-img-illustration">
-              <img src="/assets/home2025/Group.svg" alt="Greek Architecture" style="width: 100%; height: auto;" />
-            </div>
-            <div class="why-img-content">
-              <h1 class="main-page-heading">
-                <div class="heading-background-box"></div>
-                <div class="heading-text">WHY IMG?</div>
-              </h1>
-
-              <div class="why-img-text">
-                IMG is where you can get to meet, learn from, work with and
-                hopefully, become one of the best developers or designers of the
-                IIT Roorkee campus (at least). With the near-infinite resources
-                at your disposal, unleash the tech beast in you and explore
-                almost any field ‘under expert supervision’.
-              </div>
-              <a href="./about_us/">
-                <button
-                  class="site-cta-button"
-                  onclick="ga('send', 'event', 'Inner Redirect', 'change page about us', 'Redirect to About us');"
-                >
-                  Know More
-                </button>
+      <section class="updates-section" aria-labelledby="updates-heading">
+        <div class="updates-inner">
+          <h2 class="updates-heading" id="updates-heading">Updates</h2>
+          <ul class="updates-list">
+            <li>
+              <a class="update-row update-row--link" href="/design/">
+                <span class="update-body">
+                  <span class="update-date">7 December, 2026</span>
+                  <span class="update-title">IMG Design Winter Assignment Released</span>
+                </span>
+                <img class="update-icon" src="/assets/icons/arrow-up-right.svg" alt="" width="16" height="16" />
               </a>
-            </div>
-            
-          </div>
-        </div>
-      </section>
-      <section class="updates-section">
-        <div class="site-container">
-          <div class="updates-wrapper">
-            <h1 class="main-page-heading">
-              <div class="heading-background-box"></div>
-              <div class="heading-text">UPDATES</div>
-            </h1>
-          </div>
-          <div class="updates">
-            <!-- <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">14 March, 2022</div>
-                <div class="update-text">IMG will be conducting its Recruitment Talk on <strong>14 March, 2022 6:00 PM</strong> on <a href="https://youtu.be/wTx28Ke-_c4" target="_blank">Youtube</a>.</div>
+            </li>
+            <li>
+              <a class="update-row update-row--link" href="/development/">
+                <span class="update-body">
+                  <span class="update-date">7 December, 2026</span>
+                  <span class="update-title">IMG Development Winter Assignment Released</span>
+                </span>
+                <img class="update-icon" src="/assets/icons/arrow-up-right.svg" alt="" width="16" height="16" />
+              </a>
+            </li>
+            <li>
+              <div class="update-row">
+                <span class="update-body">
+                  <span class="update-date">2 November, 2026</span>
+                  <span class="update-title">The GSoC Wormhole</span>
+                </span>
+                <img class="update-icon" src="/assets/icons/check-circle.svg" alt="Completed" width="16" height="16" />
               </div>
-            </div>
-            <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">16 January, 2022</div>
-                <div class="update-text">IMG conducts Oauth workshop. Join <a href="https://youtu.be/goaVZx2PcFg" class="text-link"> Youtube Livestream </a> from 5-7 PM.</div>
+            </li>
+            <li>
+              <div class="update-row">
+                <span class="update-body">
+                  <span class="update-date">30 October, 2026</span>
+                  <span class="update-title">IMG Intro Talk 2026</span>
+                </span>
+                <img class="update-icon" src="/assets/icons/check-circle.svg" alt="Completed" width="16" height="16" />
               </div>
-            </div>
-            <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">15 January, 2022</div>
-                <div class="update-text">IMG conducts design workshop. Join <a href="https://youtu.be/MtBL-4dPc6c" class="text-link"> Youtube Livestream </a> from 5-7 PM.</div>
+            </li>
+            <li>
+              <div class="update-row">
+                <span class="update-body">
+                  <span class="update-date">30 September, 2026</span>
+                  <span class="update-title">Think like a Designer!</span>
+                </span>
+                <img class="update-icon" src="/assets/icons/check-circle.svg" alt="Completed" width="16" height="16" />
               </div>
-            </div>
-            <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">14 January, 2022</div>
-                <div class="update-text">IMG conducts workshop on javascript. Join <a href="https://youtu.be/y5TXGy-2CiQ" class="text-link"> Youtube Livestream </a> from 5-7 PM.</div>
+            </li>
+            <li>
+              <div class="update-row">
+                <span class="update-body">
+                  <span class="update-date">20 August, 2026</span>
+                  <span class="update-title">API Fight Club</span>
+                </span>
+                <img class="update-icon" src="/assets/icons/check-circle.svg" alt="Completed" width="16" height="16" />
               </div>
-            </div> -->
-            <!-- <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">23 March, 2025</div>
-                <div class="update-text">
-                  <p>IMG will be conducting the Recruitment Test for Developers on <strong>27 March, 2025 6:30 PM</strong> (for 1st year students only).</p>
-                  <p>Register <a href="https://channeli.in/forminator/forms/32/fill" target="_blank">here</a> for the test.</p>
-                </div>
-              </div>
-            </div>
-            <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">23 March, 2025</div>
-                <div class="update-text">
-                  <p>Design assignment published on the website. Deadline - <strong>25 March, 2025 11:59 PM</strong>.</p>
-                  
-                </div>
-              </div>
-            </div> -->
-
-			<div class="update-item">
-				<div class="update-content" onClick="window.location.href='/design'">
-					<div class="update-time">12 December, 2025</div>
-					<div class="update-text">IMG Design Winter Assignment Released</div>
-				</div>
-			</div>
-      	<div class="update-item">
-				<div class="update-content" onClick="window.location.href='/development'">
-					<div class="update-time">12 December, 2025</div>
-					<div class="update-text">IMG DevelopmentWinter Assignment Released</div>
-				</div>
-			</div>
-			<div class="update-item">
-				<div class="update-content">
-					<div class="update-time">7 November, 2025</div>
-					<div class="update-text">IMG Intro Talk</div>
-				</div>
-			</div>
-            <div class="update-item">
-			<div class="update-content">
-                <div class="update-time">29 October, 2025</div>
-                <div class="update-text">
-					Design Workshop
-                </div>
-              </div>
-            </div>
-			<div class="update-item">
-				<div class="update-content">
-					<div class="update-time">29 August, 2025</div>
-					<div class="update-text">
-						The Intelligent Side Of Web Automation Workshop
-					</div>
-				</div>
-			</div>
-			<!-- <div class="update-item">
-				<div class="update-content" onClick="window.location.href='/'">
-					<div class="update-time">21 December, 2024</div>
-					<div class="update-text">IMG Releases Winter Assignment 2025 | Website is Live</div>
-				</div>
-			</div>
-			<div class="update-item">
-				<div class="update-content" onClick="window.location.href='https://github.com/IMGIITRoorkee/MergeFest-Hacker/'">
-					<div class="update-time">16 December, 2024</div>
-					<div class="update-text">IMG Merge Fest Starts | Live on GitHub </div>
-				</div>
-			</div> -->
-            <!-- <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">22 January, 2025</div>
-                <div class="update-text">
-                  <p>
-                    IMG will be conducting the Recruitment Test for Developers
-                    on <strong>22 January, 2025 9:00 PM</strong>.
-                  </p>
-                  <p>
-                    Register
-                    <a
-                      href="https://channeli.in/forminator/forms/47/fill"
-                      target="_blank"  style="color: white; text-decoration:none;"
-                      >here</a
-                    >
-                    for the test.
-                  </p>
-                </div>
-              </div>
-            </div> -->
-            <!--<div class="update-item">
-              <div class="update-content">
-                <div class="update-time">24 March, 2022</div>
-                <div class="update-text">IMG announces Design Assignment for 2022</div>
-              </div>
-            </div>
-            <div class="update-item">
-              <div class="update-content">
-                <div class="update-time">30 March, 2022</div>
-                <div class="update-text">IMG announces results of Recruitment for 2022</div>
-              </div>
-            </div> -->
-          </div>
+            </li>
+          </ul>
         </div>
       </section>
     </main>
     <footer class="site-footer">
-      <div class="footer-content">
-        <div class="footer-column-decoration">
-          <img src="/assets/home2025/harp.svg" alt="Greek Column" class="footer-column-image home-footer-harp" />
+      <div class="site-footer-inner">
+        <div class="sociallinks">
+          <a href="https://img.channeli.in/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG website" onclick="ga('send', 'social', 'IMG Website', 'visit', 'https://img.channeli.in/');">
+            <img src="/assets/social_icons_2027/img.svg" alt="" width="24" height="24" />
+          </a>
+          <a href="https://www.facebook.com/IMGIITRoorkee/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Facebook" onclick="ga('send', 'social', 'Facebook', 'visit', 'https://www.facebook.com/IMGIITRoorkee/');">
+            <img src="/assets/social_icons_2027/facebook.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.instagram.com/img_iitr/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Instagram" onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.instagram.com/img_iitr/');">
+            <img src="/assets/social_icons_2027/instagram.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.youtube.com/user/IMGIITR" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on YouTube" onclick="ga('send', 'social', 'YouTube', 'visit', 'https://www.youtube.com/user/IMGIITR');">
+            <img src="/assets/social_icons_2027/youtube.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://github.com/IMGIITRoorkee" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on GitHub" onclick="ga('send', 'social', 'GitHub', 'visit', 'https://github.com/IMGIITRoorkee');">
+            <img src="/assets/social_icons_2027/github.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://discord.gg/md6pZuBE7j" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Discord" onclick="ga('send', 'social', 'Discord', 'visit', 'https://discord.gg/md6pZuBE7j');">
+            <img src="/assets/social_icons_2027/discord.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ" class="sociallink" target="_blank" rel="noopener" aria-label="IMG WhatsApp community" onclick="ga('send', 'social', 'WhatsApp', 'join', 'https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ');">
+            <img src="/assets/social_icons_2027/whatsapp.svg" alt="" width="20" height="20" />
+          </a>
         </div>
-        <div class="footer-main">
-          <div class="site-container">
-            <div class="site-footer-wrapper">
-              <div class="sociallinks">
-                <a
-                  href="https://img.channeli.in/"
-                  class="sociallink"
-                  target="_blank"
-                  onclick="ga('send', 'social', 'IMG Website', 'visit', 'https://img.channeli.in/');"
-                >
-                  <img src="/assets/social_icons/website.svg" alt="website-icon" />
-                </a>
-                <a
-                  href="https://www.facebook.com/IMGIITRoorkee/"
-                  class="sociallink"
-                  target="_blank"
-                  onclick="ga('send', 'social', 'Facebook', 'visit', 'https://www.facebook.com/IMGIITRoorkee/');"
-                >
-                  <img src="/assets/social_icons/fb.svg" alt="facebook-icon" />
-                </a>
-                <a
-                  href="https://www.instagram.com/img_iitr/"
-                  class="sociallink"
-                  target="_blank"
-                  onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.instagram.com/img_iitr/');"
-                >
-                  <img
-                    src="/assets/social_icons/instagram.svg"
-                    alt="instagram-icon"
-                  />
-                </a>
-                <a
-                  href="https://www.youtube.com/user/IMGIITR"
-                  class="sociallink"
-                  target="_blank"
-                  onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.youtube.com/user/IMGIITR');"
-                >
-                  <img src="/assets/social_icons/youtube.svg" alt="youtube-icon" />
-                </a>
-                <a
-                  href="https://github.com/IMGIITRoorkee"
-                  class="sociallink"
-                  target="_blank"
-                  onclick="ga('send', 'social', 'GitHub', 'visit', 'https://github.com/IMGIITRoorkee');"
-                >
-                  <img src="/assets/social_icons/github.svg" alt="github-icon" />
-                </a>
-                <a
-                  href="https://discord.gg/md6pZuBE7j"
-                  class="sociallink"
-                  target="_blank"
-                  onclick="ga('send', 'social', 'Discord', 'visit', 'https://discord.gg/md6pZuBE7j');"
-                >
-                  <img src="/assets/social_icons/discord.svg" alt="discord-icon" />
-                </a>
-              </div>
-              <div class="made-with-heart">
-                Made with <span style="color: red;">&hearts;</span> by Information Management Group
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="footer-decoration">
-        <img src="/assets/home2025/footer.svg" alt="Footer decoration" class="footer-decoration-image" />
+        <p class="made-with-heart">
+          Made with <img class="made-with-heart-icon" src="/assets/social_icons_2027/heart.svg" alt="love" width="14" height="14" /> by
+          <a href="https://img.channeli.in/" target="_blank" rel="noopener">Information Management Group</a>
+        </p>
       </div>
     </footer>
-  <div class="audio-button" onclick="toggleAudio()">
-    <img id="audio-icon" src="/assets/play-fill.svg" alt="Play Audio" />
-  </div>
-  <audio id="batman-theme" src="/assets/sound/greek.mp3"></audio>
   </body>
 </html>

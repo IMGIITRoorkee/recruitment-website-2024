@@ -17,35 +17,18 @@
 }
 
 @media screen and (max-width: 600px) {
-    .navlinks {
-        
+    .site-footer {
+        padding: 40px 0;
     }
-    .site-footer-wrapper {
-        justify-content: space-around;
-        font-size : 0.64rem;
-        font-family: Inter;
-        color: ffffff;
+    .sociallinks {
+        gap: 4px;
     }
-    .discord-join-button {
-        margin-top: -1em;
+    .sociallink {
+        width: 36px;
+        height: 36px;
     }
-    .sociallink img {
-        width: 0.75em;
-    }
-    .sociallink img[src="/assets/social_icons/fb.svg"] {
-        width: 0.5em;
-    }
-    .sociallink img[src="/assets/social_icons/website.svg"] {
-        width: 1em;
-    }
-    .page-heading-background {
-        /* background: url('/assets/aboutusbanner.png'); */
-        /* background-size: cover; */
-        /* background-repeat: no-repeat; */
-        /* background-position: center; */
-    }
-    .audio-button {
-        right: 10px;
-        bottom: 120px;
+    .site-footer-inner {
+        padding-left: 16px;
+        padding-right: 16px;
     }
 }

@@ -3,24 +3,38 @@
   padding: 0;
 }
 
-/* Default CSS */
+/* Theme tokens (from Figma: hello.channeli) */
 :root {
+  --color-bg: #101214;
+  --color-surface: #191d20;
+  --color-border: #262b30;
+  --color-gold: #c6a56a;
+  --color-green: #234d40;
+  --color-green-border: #6a7a55;
+  --color-crimson: #8f2635;
+  --color-text: #e8e5de;
+  --color-muted: #96999b;
+
+  --font-display: 'Bebas Neue', 'Impact', sans-serif;
+  --font-body: 'Manrope', 'Inter', sans-serif;
+
+  --nav-height: 67px;
+
   font-size: 24px;
-  font-family: 'Inter';
+  font-family: var(--font-body);
   font-style: normal;
   font-weight: normal;
-  
 }
 
 body {
   display: flex;
   flex-direction: column;
-  height: 100%;
-  background-color: #1C213A;
+  min-height: 100vh;
+  background-color: var(--color-bg);
   width: 100%;
-  color:#ffffff;
-  overflow-x:scroll;
-
+  color: var(--color-text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
 }
 
 main {
@@ -28,12 +42,33 @@ main {
   flex-shrink: 0;
 }
 
-nav {
-  height: 1em;
-  min-height: 4.5em;
-  padding: auto 0;
-  background-color: #1C213A !important;
-  
+/* Header — A. Navigation Bar */
+nav.site-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 8;
+  flex-shrink: 0;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  background-color: rgba(16, 18, 20, 0.95) !important;
+  border-bottom: 1px solid var(--color-border);
+}
+
+nav.site-navbar::before {
+  content: "";
+  display: block;
+  height: 2px;
+  opacity: 0.8;
+  background: linear-gradient(90deg, rgba(35, 77, 64, 0) 0%, var(--color-green) 50%, rgba(35, 77, 64, 0) 100%);
+}
+
+nav.site-navbar > .site-container {
+  max-width: 1280px;
+  height: 64px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
 }
 
 .site-container {
@@ -61,54 +96,78 @@ nav {
 .site-home-link {
   display: flex;
   flex-direction: row;
+  gap: 16px;
   text-decoration: none;
   align-items: center;
   user-select: none;
+  border-radius: 4px;
 }
 
 .site-logo {
-  display: inline-block;
-  width: 2.25em;
+  display: block;
+  width: 32px;
+  height: 32px;
+  padding: 2px;
 }
 
 .site-logo-text {
-  font-family: 'adonais';
-  font-weight: 400;
-  font-size: 0.75em;
-  line-height: 1rem;
-  margin-left: 1em;
-  color: #FFDD61;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 12px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.site-logo-title {
+  color: var(--color-gold);
+}
+
+.site-logo-subtitle {
+  color: #ffffff;
 }
 
 .navlinks-horizontal {
-  display: grid;
-  grid-column-gap: 2.1em;
-  grid-auto-flow: column;
-  color:#ffffff;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 100%;
 }
 
 .navlink {
-  font-family: 'adonais';
-  font-size: 0.675em;
-  line-height: 0.67rem;
-  color: #FFFFFF;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1.8px;
+  color: var(--color-muted);
   text-decoration: none;
   text-transform: uppercase;
   user-select: none;
+  transition: color 0.25s ease, border-color 0.25s ease;
 }
 
-.navlink[selected="True"] {
-   font-weight: 900;
-  color: #C9A227;
+.navlinks-horizontal .navlink {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  box-sizing: border-box;
+  padding-top: 2px;
+  border-bottom: 2px solid transparent;
 }
+
+.navlink:hover,
+.navlink[selected="True"],
 .navlink[selected="True"]:hover {
-  font-weight: 900;
-  color: #C9A227;
+  color: var(--color-gold);
 }
 
-.navlink:hover {
-  transition-duration: 0.3s;
-  color: #C9A227;
+.navlinks-horizontal .navlink[selected="True"] {
+  border-bottom-color: var(--color-crimson);
 }
 
 #overlay {
@@ -122,25 +181,25 @@ nav {
 }
 
 .site-cta-button {
-  font-family: 'Funnel Display';
-  font-weight: bold;
-  background: #C9A227;
-  color: #13181C;
-  border: none;
-  padding: 0.5rem 2rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  background: var(--color-green);
+  color: var(--color-text);
+  border: 1px solid var(--color-green-border);
+  padding: 13px 25px;
   cursor: pointer;
-  font-size: 0.67rem;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.5px;
   user-select: none;
-  border-radius: 2px;
+  border-radius: 4px;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
 }
 
 .site-cta-button:hover {
-  transition: 0.25s;
-  background: #EAE2D7;
-  box-shadow: 0px 0px 32px rgba(58, 38, 38, 0.2);
-  border-radius: 2px;
-  color: #254F73;
-
+  background: #2c6352;
+  border-color: var(--color-gold);
+  color: #ffffff;
 }
 
 .site-cta-button:active {
@@ -165,158 +224,6 @@ nav {
 .site-ghost-button:active {
   border: none;
 }
-
-footer {
-  background-color: #1C213A;
-  z-index: 0;
-  width: 100%;
-  position: relative;
-}
-
-.footer-content {
-  display: flex;
-  gap: 2em;
-  padding: 2em 0;
-  align-items: flex-start;
-}
-
-.footer-column-decoration {
-  flex-shrink: 0;
-  width: 50px;
-  display: flex;
-  height: 50px;
-  justify-content: center;
-  padding: 0 1em;
-}
-
-.footer-column-image {
-  width: 100%;
-  height: auto;
-  max-width: 100px;
-}
-
-.footer-main {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  padding: 0;
-  width: 100%;
-}
-
-.footer-harp {
-  transform: scaleX(-1);
-  scale: 0.14;
-  position: absolute; 
-  right: -14.6em;
-  bottom: -36.3em;
-  /* width: clamp(110px, 16vw, 210px); */
-  height: auto;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.footer-decoration {
-  width: 100vw;
-  max-width: 100%;
-  overflow: hidden;
-  background-color: #1C213A;
-  height: 50px;
-  line-height: 0;
-  margin: 0;
-  padding: 0;
-  position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
-}
-
-.footer-decoration-image {
-  width: 100%;
-  height: 50px;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-  margin: 0;
-  padding: 0;
-}
-
-.site-footer-wrapper {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5em;
-  font-family: Inter;
-  padding: 1.5em 0 2.5em;
-}
-
-.discord-join-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background: #F2C94C;
-  color: #000000;
-  padding: 0.75rem 1.5rem;
-  border-radius: 8px;
-  text-decoration: none;
-  font-family: 'funnel display';
-  font-weight: bold;
-  font-size: 0.9rem;
-  text-transform: uppercase;
-  transition: background 0.3s;
-  cursor: pointer;
-  margin-top: -4em;
-}
-
-.discord-join-button:hover {
-  background: #E5B83A;
-}
-
-.discord-button-icon {
-  width: 1.2rem;
-  height: 1.2rem;
-  filter: brightness(0);
-}
-
-.site-footer-wrapper .navlink {
-  color: #C9A227 !important;
-}
-
-.sociallinks {
-  z-index: 5;
-  display: grid;
-  grid-column-gap: 0.5em;
-  grid-auto-flow: column;
-  color: #C9A227;
-}
-
-.sociallink {
-  text-decoration: none;
-  text-transform: uppercase;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.sociallink:hover{
-  transition-duration: 0.3s;
-  color: #F83048
-}
-.sociallink img {
-  width: 0.65em;
-}
-
-.sociallink img[src="/assets/social_icons/fb.svg"] {
-  width: 0.5em;
-}
-
-.sociallink img[src="/assets/social_icons/website.svg"] {
-  width: 1em;
-}
-
 
 /* Pages related CSS */
 
@@ -358,8 +265,10 @@ footer {
 }
 
 .heading-text {
-  font-family: 'adonais', sans-serif;
-  color: #C9A227;
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.025em;
+  color: var(--color-gold);
   position: relative;
   z-index: 2;
    /* color: #FFDD61; */
@@ -522,14 +431,6 @@ footer {
   color: #FFFFFF;
 }
 
-.made-with-heart{
-  z-index: 5;
-	font-family: 'Funnel Display';
-	font-size: 0.7em;
-  color : #C9A227;
-  white-space: nowrap;
-}
-
 @media screen and (max-width: 450px) {
   .page-title {
     font-size: 1.5rem;
@@ -540,10 +441,6 @@ footer {
     font-size: 1.5em;
   }
 
-	.site-footer-wrapper{
-		flex-direction: column;
-		gap:15px;
-	}
 }
 
 @font-face {
@@ -577,26 +474,312 @@ footer {
 
 } */
 
-.audio-button {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background-color: #FFDD61;
-  border-radius: 50%;
-  padding: 10px;
-  cursor: pointer;
-  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
-  z-index: 3;
+/* ---------- G. Footer ---------- */
+.site-footer {
+  position: relative;
+  padding: 49px 0 48px;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border);
 }
 
-.audio-button img {
-  width: 30px;
-  height: 30px;
+.site-footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
 }
 
-.home-footer-harp {
-  /* custom styles only for this harp */
-  /* add overrides here */
+.sociallinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* 40px tap area around each icon */
+.sociallink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  opacity: 0.9;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sociallink:hover,
+.sociallink:focus-visible {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.sociallink img {
+  display: block;
+}
+
+.made-with-heart {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.made-with-heart-icon {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+}
+
+.made-with-heart a {
+  color: var(--color-gold);
+  text-decoration: none;
+}
+
+.made-with-heart a:hover {
+  text-decoration: underline;
+}
+
+/* Join Discord CTA (design & development pages) */
+.discord-cta {
+  display: flex;
+  justify-content: center;
+  padding: 8px 24px 80px;
+}
+
+.discord-join-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 33px;
+  background: var(--color-green);
+  border: 1px solid var(--color-green-border);
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-text);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.discord-join-button:hover {
+  background: #2c6352;
+  border-color: var(--color-gold);
+}
+
+.discord-button-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Cursor spotlight for cards (.about-card, .ps-card) — position set by js/card_spotlight.js */
+.has-spotlight {
+  --mx: 50%;
+  --my: 0%;
+}
+
+.has-spotlight > * {
+  position: relative;
+  z-index: 1;
+}
+
+.has-spotlight > .card-spotlight {
   position: absolute;
-  bottom: 1.9em;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: radial-gradient(360px circle at var(--mx) var(--my), var(--glow, rgba(198, 165, 106, 0.18)), transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.has-spotlight:hover > .card-spotlight {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .has-spotlight > .card-spotlight {
+    display: none;
+  }
+}
+
+
+/* ===== Modern polish ===== */
+
+/* 1. Scroll reveal (classes added by js/reveal.js).
+   Uses `translate` + an animation so it never clashes with cards' own hover transforms/transitions. */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+html.reveal-ready .reveal:not(.is-visible) {
+  opacity: 0;
+}
+
+html.reveal-ready .reveal.is-visible {
+  animation: reveal-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  animation-delay: var(--reveal-delay, 0ms);
+}
+
+/* 2. Glass navbar once the page is scrolled (.sticky comes from js/fix_header.js).
+   The blur lives on a pseudo-element, not on the nav itself, so the fixed mobile
+   sidebar inside the nav is not trapped in a new containing block. */
+nav.site-navbar {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+nav.site-navbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  backdrop-filter: blur(16px) saturate(140%);
+  transition: opacity 0.3s ease;
+}
+
+nav.site-navbar.sticky {
+  background-color: rgba(16, 18, 20, 0.62) !important;
+}
+
+nav.site-navbar.sticky::after {
+  opacity: 1;
+}
+
+/* 3. Smooth in-page scrolling and a soft fade between pages (cross-document view transitions). */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root) {
+    animation: page-fade-out 0.22s ease both;
+  }
+
+  ::view-transition-new(root) {
+    animation: page-fade-in 0.32s ease both;
+  }
+}
+
+nav.site-navbar {
+  view-transition-name: site-navbar;
+}
+
+@keyframes page-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+/* 4. Buttons: a gold shine sweeps across on hover, and they press in on click. */
+.site-cta-button,
+.discord-join-button,
+.ps-card-download {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.site-cta-button::after,
+.discord-join-button::after,
+.ps-card-download::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -75%;
+  width: 50%;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(100deg, rgba(198, 165, 106, 0) 0%, rgba(198, 165, 106, 0.35) 50%, rgba(198, 165, 106, 0) 100%);
+  transform: skewX(-20deg);
+  opacity: 0;
+}
+
+.site-cta-button,
+.discord-join-button,
+.ps-card-download {
+  transition-property: background, background-color, border-color, color, transform, box-shadow;
+  transition-duration: 0.25s, 0.25s, 0.25s, 0.25s, 0.12s, 0.25s;
+}
+
+@media (hover: hover) {
+  .site-cta-button:hover,
+  .discord-join-button:hover,
+  .ps-card-download:hover {
+    box-shadow: 0 6px 20px -8px rgba(198, 165, 106, 0.45);
+  }
+
+  .site-cta-button:hover::after,
+  .discord-join-button:hover::after,
+  .ps-card-download:hover::after {
+    opacity: 1;
+    animation: button-shine 0.75s ease forwards;
+  }
+}
+
+.site-cta-button:active,
+.discord-join-button:active,
+.ps-card-download:active {
+  transform: scale(0.97);
+  border: 1px solid var(--color-gold);
+}
+
+@keyframes button-shine {
+  from {
+    left: -75%;
+  }
+  to {
+    left: 125%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-cta-button:hover::after,
+  .discord-join-button:hover::after,
+  .ps-card-download:hover::after {
+    animation: none;
+    opacity: 0;
+  }
+
+  .site-cta-button:active,
+  .discord-join-button:active,
+  .ps-card-download:active {
+    transform: none;
+  }
 }

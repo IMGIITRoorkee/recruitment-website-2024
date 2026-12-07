@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>
-        IMG Recruitment 2026
+        IMG Recruitment 2027
     </title>
-    <link rel="icon" href="/assets/IMG.png" type="image/ico" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!--Imports-->
@@ -25,6 +25,7 @@
 
 
     <!--Stylesheets-->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link href="/css/base.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_hamburger.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_mobile.css" type="text/css" rel="stylesheet" />
@@ -37,7 +38,9 @@
     <script type="text/javascript" src="/js/notifications.js"></script>
     <script type="text/javascript" src="/js/base_hamburger.js"></script>
     <script type="text/javascript" src="/js/fix_header.js"></script>
+    <script type="text/javascript" src="/js/reveal.js"></script>
     <script type="text/javascript" src="/js/image_gallery.js"></script>
+    <script type="text/javascript" src="/js/card_spotlight.js" defer></script>
     <script type="text/javascript" src="/js/toggle_overlay.js"></script>
 
     <!--Development mode, live reload-->
@@ -47,14 +50,14 @@
     <!--Meta tags for social sites, because we know how to use them-->
     <!-- Themes -->
     <!-- Chrome, Firefox OS and Opera -->
-    <meta name="theme-color" content="#293B52">
+    <meta name="theme-color" content="#101214">
     <!-- Windows Phone -->
-    <meta name="msapplication-navbutton-color" content="#293B52">
+    <meta name="msapplication-navbutton-color" content="#101214">
     <!-- iOS Safari -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="#293B52">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#101214">
 
     <!-- Facebook -->
-    <meta property="og:title" content="IMG Recruitment 2025" />
+    <meta property="og:title" content="IMG Recruitment 2027" />
     <meta property="og:type" content="Recruitment" />
     <meta property="og:image" content="https://hello.channeli.in/assets/meta_thumbnail.png" />
     <meta property="og:url" content="https://hello.channeli.in/about_us" />
@@ -73,7 +76,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://hello.channeli.in/assets/meta_thumbnail.png">
-    <meta name="twitter:title" content="IMG Recruitment 2025">
+    <meta name="twitter:title" content="IMG Recruitment 2027">
     <meta name="twitter:url" content="https://hello.channeli.in/about_us">
     <meta name="twitter:description" content="IMG announces Recruitment 2025. We are looking for talented devlopers and 
     designers who have a desire to learn and grow. Read more about the recruitment process, assignments and our 
@@ -105,10 +108,10 @@
             <div class="site-navbar-wrapper">
                 <div>
                     <a href="/" class="site-home-link">
-                        <img src="/assets/img-batman-logo.png" class="site-logo" alt="IMG logo" />
+                        <img src="/assets/img-logo-gold.svg" class="site-logo" alt="IMG logo" />
                         <div class="site-logo-text">
-                            Recruitment
-                            <br /> 2026
+                          <span class="site-logo-title">Recruitment 2027</span>
+                          <span class="site-logo-subtitle">IIT Roorkee</span>
                         </div>
                     </a>
                 </div>
@@ -170,242 +173,156 @@
         </div>
     </nav>
     <div id="overlay" onclick="hideOverlay()"></div>
-    <main class="development">
-        <section class="page-heading-background">
-            <h1 class="page-heading">
-                <div class="heading-background-box"></div>
-                <div class="heading-text">ABOUT US</div>
-            </h1>
-        </section>
-        <section>
-            <div class="site-container-about">
-                <div class="about-us-introduction">
-                    IMG is where you can get to meet, learn from, work with and hopefully become one of the best developers or designers of the
-                    IIT Roorkee campus (at least). With the near-infinite resources at your disposal, unleash the tech beast
-                    in you and explore almost any field ‘under expert supervision’.
-                </div>
-                <div class="about-us-role-n-culture">
-                    <div class="about-us-section-wrapper">
-                        <h2 class="page-title">
-                            <div class="heading-background-box"></div>
-                            <div class="heading-text">OUR ROLE</div>
-                        </h2>
-                        <div class="about-us-description">
-                            <br>
-                            We’re responsible for the development, maintenance and upgradation of Internet, Intranet and mobile applications, the website,
-                            and systems of the institute.
-                            <br />
-                            <br /> For over twenty-four years, we have pushed the boundaries of the technology in the institute, by building
-                            revolutionary solutions to pervasive problems. And sometimes just fun apps for fun's sake.
-                            <br />
-                            <br /> We put the technology in the Indian Institute of Technology, Roorkee.
-                        </div>
-                    </div>
-                    <div class="about-us-section-wrapper">
-                        <h2 class="page-title">
-                            <div class="heading-background-box"></div>
-                            <div class="heading-text">OUR CULTURE</div>
-                        </h2>
-                        <div class="about-us-description">
-                            <br>
-                            When we are not busy creating magic, we have
-                            <br /> the most charged coding nights,
-                            <br /> the most intense gaming sessions,
-                            <br /> the craziest in-lab music jams,
-                            <br /> the wildest chaapos,
-                            <br /> and the most emotional farewells.
-                            <br />
-                            <br /> As we part ways, we ensure that you have the skills, the grit, and the tenacity to face the challenges
-                            of development and life. No wonder, we have alumni at the highest levels in the greatest corporations.
-                            You don’t just work here, you shine here.
-                        </div>
-                    </div>
-                </div>
+    <main class="about-page">
+          <section class="about-intro" aria-labelledby="about-heading">
+            <div class="about-container">
+              <header class="about-intro-header">
+                <h1 class="about-heading" id="about-heading">About Us</h1>
+                <p class="about-intro-text">
+                  IMG is where you can get to meet, learn from, work with and hopefully become one of the best developers or
+                  designers of the IIT Roorkee campus (at least). With the near-infinite resources at your disposal, unleash
+                  the tech beast in you and explore almost any field ‘under expert supervision’.
+                </p>
+              </header>
+              <div class="about-cards">
+                <article class="about-card about-card--gold has-spotlight">
+                  <span class="card-spotlight" aria-hidden="true"></span>
+                  <h2 class="about-card-title">Our Role</h2>
+                  <div class="about-card-body">
+                    <p>We’re responsible for the development, maintenance and upgradation of Internet, Intranet and mobile
+                      applications, the website, and systems of the institute.</p>
+                    <p>For over twenty-four years, we have pushed the boundaries of the technology in the institute, by
+                      building revolutionary solutions to pervasive problems. And sometimes just fun apps for fun’s sake.</p>
+                    <p class="about-card-emphasis">We put the technology in the Indian Institute of Technology, Roorkee.</p>
+                  </div>
+                </article>
+                <article class="about-card about-card--green has-spotlight">
+                  <span class="card-spotlight" aria-hidden="true"></span>
+                  <h2 class="about-card-title">Our Culture</h2>
+                  <div class="about-card-body">
+                    <p>When we are not busy creating magic, we have the most charged coding nights, the most intense gaming
+                      sessions, the craziest in-lab music jams, the wildest chaapos, and the most emotional farewells.</p>
+                    <p>As we part ways, we ensure that you have the skills, the grit, and the tenacity to face the challenges of
+                      development and life. No wonder, we have alumni at the highest levels in the greatest corporations. You
+                      don’t just work here, you shine here.</p>
+                  </div>
+                </article>
+              </div>
             </div>
-            <div class="image-gallery">
-                <div class="gallery-row">
-                    <div class="gallery-column">
-                        <img src="/assets/img_chapo.jpg" style="width:100%" loading="lazy" onclick="openModal();currentSlide(1)" class="hover-shadow cursor">
-                    </div>
-                    <div class="gallery-column">
-                        <img src="/assets/img_intro_talk.jpg" style="width:100%" loading="lazy" onclick="openModal();currentSlide(2)" class="hover-shadow cursor">
-                    </div>
-                    <div class="gallery-column">
-                        <img src="/assets/img_lab.jpg" style="width:100%" loading="lazy" onclick="openModal();currentSlide(3)" class="hover-shadow cursor">
-                    </div>
-                    <div class="gallery-column">
-                        <img src="/assets/img_trip.jpg" style="width:100%" loading="lazy" onclick="openModal();currentSlide(4)" class="hover-shadow cursor">
-                    </div>
-                </div>
-                <div id="myModal" class="modal" onclick="closeModal()">
-                    <!-- <span class=" close cursor" onclick="closeModal()">&times;</span> -->
-                    <div class="modal-content" onclick="modalClick(event)">
+          </section>
 
-                        <div class="mySlides">
-                            <div class="numbertext">1 / 4</div>
-                            <img src="/assets/img_chapo.jpg" style="width:100%" loading="lazy">
-                        </div>
-
-                        <div class="mySlides">
-                            <div class="numbertext">2 / 4</div>
-                            <img src="/assets/img_intro_talk.jpg" style="width:100%" loading="lazy">
-                        </div>
-
-                        <div class="mySlides">
-                            <div class="numbertext">3 / 4</div>
-                            <img src="/assets/img_lab.jpg" style="width:100%" loading="lazy">
-                        </div>
-
-                        <div class="mySlides">
-                            <div class="numbertext">4 / 4</div>
-                            <img src="/assets/img_trip.jpg" style="width:100%" loading="lazy">
-                        </div>
-
-                        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-                        <a class="next" onclick="plusSlides(1)">&#10095;</a>
-                    </div>
-                </div>
+          <section class="about-gallery" aria-label="Life at IMG">
+            <div class="gallery-grid">
+              <button type="button" class="gallery-tile" onclick="openModal();currentSlide(1)" aria-label="View photo 1 of 4: IMG members celebrating together at a late-night chapo">
+                <img src="/assets/about2027/img_chapo_1080.jpg" alt="IMG members celebrating together at a late-night chapo" width="1080" height="810" loading="lazy" />
+              </button>
+              <button type="button" class="gallery-tile" onclick="openModal();currentSlide(2)" aria-label="View photo 2 of 4: IMG Intro Talk in a packed IIT Roorkee auditorium">
+                <img src="/assets/about2027/img_intro_talk_1080.jpg" alt="IMG Intro Talk in a packed IIT Roorkee auditorium" width="1080" height="810" loading="lazy" />
+              </button>
+              <button type="button" class="gallery-tile" onclick="openModal();currentSlide(3)" aria-label="View photo 3 of 4: IMG members at work inside the lab">
+                <img src="/assets/about2027/img_lab_1080.jpg" alt="IMG members at work inside the lab" width="1080" height="810" loading="lazy" />
+              </button>
+              <button type="button" class="gallery-tile" onclick="openModal();currentSlide(4)" aria-label="View photo 4 of 4: IMG team on its annual trip">
+                <img src="/assets/about2027/img_trip_1080.jpg" alt="IMG team on its annual trip" width="1080" height="810" loading="lazy" />
+              </button>
             </div>
-            <div class="site-container-about">
-                <div class="about-us-section-wrapper">
-                    <h2 class="page-title">
-                        <div class="heading-background-box"></div>
-                        <div class="heading-text">WHY JOIN US?</div>
-                    </h2>
-                    <div class="about-us-description">
-                        You have the spark. We have the fuel.
-                        <br />From Web-Dev, Information Security, Dev-Ops, ML to anything possibly imaginable, if you can dream
-                        it, with IMG, you can build it.
-                        <br />Come and join us as we foray together into the farthest expanses of technology.
-                        <br />With the recruitments, we believe:
-                        <br />Coming together is a beginning,
-                        <br />Keeping together is progress,
-                        <br />Working together is a success.
-                    </div>
-                </div>
-                <div class="highlights-section">
-                    <div class="highlights-heading">
-                        '01
-                    </div>
-                    <span class="highlights-description">
-                        We laid our humble roots, and have never looked back since.
-                    </span>
-                </div>
-                <div class="highlights-section">
-                    <div class="highlights-heading">
-                        47
-                    </div>
-                    <span class="highlights-description">
-                        sharpies, all with the firm resolve "Work hard, party harder!"
-                    </span>
-                </div>
-                <div class="highlights-section">
-                    <div class="highlights-heading">
-                        22
-                    </div>
-                    <span class="highlights-description">
-                        applications up and running, with as many in the pipeline.
-                    </span>
-                </div>
-                <div class="highlights-section">
-                    <div class="highlights-heading">
-                        15k
-                    </div>
-                    <span class="highlights-description">
-                        (and counting) social media followers, who love us and our work.
-                    </span>
-                </div>
-                <div class="about-us-section-wrapper">
-                    <div class="about-us-description">
-                        *A complete list of achievements of our current group members and the alumni is omitted due to space constraints. Can be
-                        accessed on request.
-                    </div>
-                </div>
+            <div id="myModal" class="modal" onclick="closeModal()" role="dialog" aria-modal="true" aria-label="Photo viewer">
+              <div class="modal-content" onclick="modalClick(event)">
+                <figure class="mySlides">
+                  <div class="numbertext">1 / 4</div>
+                  <img src="/assets/about2027/img_chapo_1920.jpg" alt="IMG members celebrating together at a late-night chapo" loading="lazy" />
+                </figure>
+                <figure class="mySlides">
+                  <div class="numbertext">2 / 4</div>
+                  <img src="/assets/about2027/img_intro_talk_1920.jpg" alt="IMG Intro Talk in a packed IIT Roorkee auditorium" loading="lazy" />
+                </figure>
+                <figure class="mySlides">
+                  <div class="numbertext">3 / 4</div>
+                  <img src="/assets/about2027/img_lab_1920.jpg" alt="IMG members at work inside the lab" loading="lazy" />
+                </figure>
+                <figure class="mySlides">
+                  <div class="numbertext">4 / 4</div>
+                  <img src="/assets/about2027/img_trip_1920.jpg" alt="IMG team on its annual trip" loading="lazy" />
+                </figure>
+                <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close photo viewer">&times;</button>
+                <button type="button" class="prev" onclick="plusSlides(-1)" aria-label="Previous photo">&#10094;</button>
+                <button type="button" class="next" onclick="plusSlides(1)" aria-label="Next photo">&#10095;</button>
+              </div>
             </div>
-        </section>
-        <section>
-            <!-- <div class="questions-set">
-                <div class="question-items">
-                    <div class="question-term">Feeling curious?</div>
-                    <div class="question-description">Come to the lab</div>
+          </section>
+
+          <section class="about-join" aria-labelledby="why-join-heading">
+            <div class="about-join-inner">
+              <div class="about-join-statement">
+                <p class="about-eyebrow">Recruitment dossier // The covenant</p>
+                <h2 class="about-join-heading" id="why-join-heading">Why Join Us?</h2>
+                <p class="about-join-lead">You have the spark. We have the fuel.</p>
+                <p class="about-join-text">From Web-Dev, Information Security, Dev-Ops, ML to anything possibly imaginable, if you
+                  can dream it, with IMG, you can build it. Come and join us as we foray together into the farthest expanses of
+                  technology.</p>
+                <p class="about-join-text">With the recruitments, we believe:<br />Coming together is a beginning,<br />Keeping
+                  together is progress,<br />Working together is a success.</p>
+              </div>
+              <dl class="about-stats">
+                <div class="about-stat">
+                  <dt class="about-stat-value">'01</dt>
+                  <dd class="about-stat-label">We laid our humble roots, and have never looked back since.</dd>
                 </div>
-                <div class="question-items">
-                    <div class="question-term">Feeling geeky?</div>
-                    <div class="question-description">Come to the lab</div>
+                <div class="about-stat">
+                  <dt class="about-stat-value">47</dt>
+                  <dd class="about-stat-label">sharpies, all with the firm resolve “Work hard, party harder!”</dd>
                 </div>
-                <div class="question-items">
-                    <div class="question-term">Feeling dull?</div>
-                    <div class="question-description">Come to the lab</div>
+                <div class="about-stat">
+                  <dt class="about-stat-value">22</dt>
+                  <dd class="about-stat-label">applications up and running, with as many in the pipeline.</dd>
                 </div>
-                <div class="question-items">
-                    <div class="question-term">Feeling motivated?</div>
-                    <div class="question-description">Come to the lab</div>
+                <div class="about-stat">
+                  <dt class="about-stat-value">15k</dt>
+                  <dd class="about-stat-label">(and counting) social media followers, who love us and our work.</dd>
                 </div>
-                <div class="question-items">
-                    <div class="question-term">Feeling homesick?</div>
-                    <div class="question-description">Come to the lab</div>
-                </div>
-                <div class="question-items">
-                    <div class="question-term">Feeling fantastic?</div>
-                    <div class="question-description">Come to the lab</div>
-                </div>
-                <div class="question-items">
-                    <div class="question-term">Feeling creative?</div>
-                    <div class="question-description">Come to the lab</div>
-                </div>
-            </div>
-            <div class="question-items-special">Feeling nothing?
-                <div class="question-description-special">Come to the lab</div>
-            </div> -->
-            <div class="website-link">
-                <a href="https://img.channeli.in">
-                    <button class='site-cta-button' onclick="ga('send', 'event', 'Inner Redirect', 'redirect-IMG_website', 'Redirect to IMG Website');">
-                        Visit IMG Website
-                    </button>
+              </dl>
+              <div class="about-join-footer">
+                <p class="about-footnote">*A complete list of achievements of our current group members and the alumni is
+                  omitted due to space constraints. Can be accessed on request.</p>
+                <a href="https://img.channeli.in" class="site-cta-button about-website-cta" target="_blank" rel="noopener"
+                  onclick="ga('send', 'event', 'Inner Redirect', 'redirect-IMG_website', 'Redirect to IMG Website');">
+                  Visit IMG Website
+                  <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4.36 12.31 3.12 11.07 9.3 4.88H3.88V3.12h8.43v8.43h-1.77V6.13z"/></svg>
                 </a>
+              </div>
             </div>
-        </section>
+          </section>
     </main>
     <footer class="site-footer">
-        <div class="site-container">
-            <div class="site-footer-wrapper">
-                <div class="sociallinks">
-                    <a href="https://img.channeli.in/" class="sociallink" target="_blank" onclick="ga('send', 'social', 'IMG Website', 'visit', 'https://img.channeli.in/');">
-                        <img src="/assets/social_icons/website.svg" alt="website-icon" />
-                    </a>
-                    <a href="https://www.facebook.com/IMGIITRoorkee/" class="sociallink" target="_blank" onclick="ga('send', 'social', 'Facebook', 'visit', 'https://www.facebook.com/IMGIITRoorkee/');">
-                        <img src="/assets/social_icons/fb.svg" alt="facebook-icon" />
-                    </a>
-                    <a href="https://www.instagram.com/img_iitr/" class="sociallink" target="_blank" onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.instagram.com/img_iitr/');">
-                        <img src="/assets/social_icons/instagram.svg" alt="instagram-icon" />
-                    </a>
-                    <a
-              href="https://www.youtube.com/user/IMGIITR"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.youtube.com/user/IMGIITR');"
-            >
-              <img
-                src="/assets/social_icons/youtube.svg"
-                alt="youtube-icon"
-              />
-            </a>
-                    <a href="https://github.com/IMGIITRoorkee" class="sociallink" target="_blank" onclick="ga('send', 'social', 'GitHub', 'visit', 'https://github.com/IMGIITRoorkee');">
-                        <img src="/assets/social_icons/github.svg" alt="github-icon" />
-                    </a>
-                    <a href="https://discord.gg/md6pZuBE7j" class="sociallink" target="_blank" onclick="ga('send', 'social', 'Discord', 'visit', 'https://discord.gg/YJHYn9EuqH');">
-                        <img src="/assets/social_icons/discord.svg" alt="discord-icon" />
-                    </a>
-                </div>
-			<div class="made-with-heart">
-				Made with <span style="color: red;">&hearts;</span> by Information Management Group
-			</div>
-            </div>
+      <div class="site-footer-inner">
+        <div class="sociallinks">
+          <a href="https://img.channeli.in/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG website" onclick="ga('send', 'social', 'IMG Website', 'visit', 'https://img.channeli.in/');">
+            <img src="/assets/social_icons_2027/img.svg" alt="" width="24" height="24" />
+          </a>
+          <a href="https://www.facebook.com/IMGIITRoorkee/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Facebook" onclick="ga('send', 'social', 'Facebook', 'visit', 'https://www.facebook.com/IMGIITRoorkee/');">
+            <img src="/assets/social_icons_2027/facebook.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.instagram.com/img_iitr/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Instagram" onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.instagram.com/img_iitr/');">
+            <img src="/assets/social_icons_2027/instagram.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.youtube.com/user/IMGIITR" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on YouTube" onclick="ga('send', 'social', 'YouTube', 'visit', 'https://www.youtube.com/user/IMGIITR');">
+            <img src="/assets/social_icons_2027/youtube.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://github.com/IMGIITRoorkee" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on GitHub" onclick="ga('send', 'social', 'GitHub', 'visit', 'https://github.com/IMGIITRoorkee');">
+            <img src="/assets/social_icons_2027/github.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://discord.gg/md6pZuBE7j" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Discord" onclick="ga('send', 'social', 'Discord', 'visit', 'https://discord.gg/md6pZuBE7j');">
+            <img src="/assets/social_icons_2027/discord.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ" class="sociallink" target="_blank" rel="noopener" aria-label="IMG WhatsApp community" onclick="ga('send', 'social', 'WhatsApp', 'join', 'https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ');">
+            <img src="/assets/social_icons_2027/whatsapp.svg" alt="" width="20" height="20" />
+          </a>
         </div>
-        <img src="/assets/home2025/harp.svg" alt="Decorative column" class="footer-harp" />
-        <div class="footer-decoration">
-            <img src="/assets/home2025/footer.svg" alt="Footer decoration" class="footer-decoration-image" />
-        </div>
+        <p class="made-with-heart">
+          Made with <img class="made-with-heart-icon" src="/assets/social_icons_2027/heart.svg" alt="love" width="14" height="14" /> by
+          <a href="https://img.channeli.in/" target="_blank" rel="noopener">Information Management Group</a>
+        </p>
+      </div>
     </footer>
 </body>
 

@@ -1,254 +1,377 @@
-.about-us-introduction {
-    font-family: 'Funnel Display';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 18px;
-    line-height: 25px;
-   
-    padding: 0.3em 0 2em 0;
+/* ---------- About Us page ---------- */
+
+/* B. Intro + C. Role / Culture cards */
+.about-intro {
+  position: relative;
+  padding: 80px 88px 64px;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 0%, rgba(35, 77, 64, 0.18) 0%, rgba(35, 77, 64, 0) 100%),
+    var(--color-bg);
 }
 
-.about-us-section-wrapper {
-    padding-top: 1.66em;
-    flex: 1 1 0;
+.about-container {
+  max-width: 1104px;
+  margin: 0 auto;
 }
 
-.about-us-role-n-culture{
-    display: flex;
-    padding: 0%;
-    justify-content: space-between;
-    gap: 5%;
+.about-intro-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 48px;
+  text-align: center;
 }
 
-.about-us-description {
-    z-index: 5;
-    font-family: 'Funnel Display';
-    font-weight: 400;
-    font-style: normal;
-    font-size: 18px;
-    line-height: 165%;
-    letter-spacing: 0%;
-}
-.about-us-role-n-culture .about-us-section-wrapper {
-    margin-top: 1.25em;
-    padding: 1.7em 1.8em;
-    border-radius: 1.2em;
+.about-heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 84px;
+  line-height: 84px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-gold);
 }
 
-.about-us-role-n-culture .about-us-section-wrapper:first-child {
-    background-color: #F2C14E;
-    color: #BF681B;
-}
-.about-us-role-n-culture .about-us-section-wrapper:first-child .heading-text{
-    color: #BF681B;
-}
-
-.about-us-role-n-culture .about-us-section-wrapper:last-child {
-    background-color: #BF681B;
-    color: #F2C14E;
+.about-intro-text {
+  max-width: 896px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--color-muted);
 }
 
-.about-us-role-n-culture .about-us-section-wrapper:last-child .heading-text{
-    color: #F2C14E;
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
 }
 
-.gallery-column img {
-    background: url("/assets/image_placeholder.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
+.about-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 33px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
 }
 
-.highlights-section {
-    margin-top: 1.66em
+.about-card::before,
+.about-card::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 0 solid currentColor;
 }
 
-.highlights-heading {
-    font-family: 'Funnel Display';
-    font-style: normal;
-    font-weight: 900;
-    font-size: 2em;
-    line-height: 50px;
-    color: #C9A227;
+.about-card--gold {
+  border-color: rgba(198, 165, 106, 0.7);
+  color: var(--color-gold);
 }
 
-.highlights-description {
-    font-family: 'Funnel Display';
-    font-style: normal;
-    font-weight: normal;
-    font-size: 1em;
-    line-height: 33px;
-    /* color: #222222; */
+.about-card--gold::before {
+  top: -1px;
+  left: -1px;
+  border-top-width: 2px;
+  border-left-width: 2px;
+  border-top-left-radius: 2px;
 }
 
-.questions-set {
-    display: flex;
-    max-width: 1400px;
-    margin: 0 auto;
-    margin-top: 1.66em;
-    justify-content: space-around; 
-    flex-flow: row wrap;
+.about-card--gold::after {
+  right: -1px;
+  bottom: -1px;
+  border-right-width: 2px;
+  border-bottom-width: 2px;
+  border-bottom-right-radius: 2px;
 }
 
-.question-items {
-    font-family: 'Funnel Display';
-    font-style: normal;
-    font-weight: 900;
-    font-size: 1.5em;
-    line-height: 1em;
-    /* color: #FFDD61; */
-    color: #305d60;
-    margin-top: .75em;
-    margin-right: .2em;
-    margin-left: .2em;
+.about-card--green {
+  border-color: var(--color-green);
+  color: var(--color-green);
 }
 
-.question-description {
-    font-family: Inter;
-    font-style: normal;
-    font-weight: normal;
-    font-size: .45em;
-    line-height: 1.5em;
-    color: #FFFFFF;
-    text-align: right;
+.about-card--green::before {
+  top: -1px;
+  right: -1px;
+  border-top-width: 2px;
+  border-right-width: 2px;
+  border-top-right-radius: 2px;
 }
 
-.question-items-special {
-    font-family: Inter;
-    font-style: normal;
-    font-weight: 900;
-    font-size: 1.5em;
-    line-height: 1em;
-    color: #305d60;
-    margin-top: .75em;
-    text-align: center;
-    margin-bottom: .74em;
+.about-card--green::after {
+  left: -1px;
+  bottom: -1px;
+  border-left-width: 2px;
+  border-bottom-width: 2px;
+  border-bottom-left-radius: 2px;
 }
 
-.question-description-special {
-    font-family: Inter;
-    font-style: normal;
-    font-weight: 900;
-    font-size: .9em;
-    line-height: 1.25em;
-    color: #FFFFFF;
-    text-align: center;
+/* Hover: lift, brighter border, glow, extended brackets, cursor spotlight */
+.about-card {
+  --glow: rgba(198, 165, 106, 0.18);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.website-link{
-    margin-top: 2em;
-    text-align: center;
-    margin-bottom: 2.25em;
-}
-.website-link .site-cta-button{
-    z-index: 5;
-    scale: 1.4;
-    font-family: 'Funnel Display';
-    font-weight: bold;
-    background: #F2C14E;
-    color: #BF681B;
-    border: none;
-    border-radius: 9px;
-    padding: 0.5rem 2rem;
-    cursor: pointer;
-    font-size: 0.67rem;
-    user-select: none;
-}
-.website-link .site-cta-button:hover {
-  transition: 0.25s;
-  background: #BF681B;
-  box-shadow: 0px 0px 32px rgba(58, 38, 38, 0.2);
-  border-radius: 12px;
-  color: #F2C14E;
-
+.about-card--green {
+  --glow: rgba(46, 140, 108, 0.22);
 }
 
-@media screen and (max-width: 1170px) {
-  .about-us-role-n-culture {
-    flex-direction: column;
-    gap: 1.5em;
+.about-card::before,
+.about-card::after {
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.8), 0 0 0 1px var(--glow), 0 0 32px -8px var(--glow);
+}
+
+.about-card--gold:hover {
+  border-color: var(--color-gold);
+}
+
+.about-card--green:hover {
+  border-color: #2e8c6c;
+}
+
+.about-card:hover::before,
+.about-card:hover::after {
+  width: 28px;
+  height: 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-card,
+  .about-card::before,
+  .about-card::after {
+    transition: none;
   }
+  .about-card:hover {
+    transform: none;
+  }
+}
 
-  .about-us-role-n-culture .about-us-section-wrapper {
-    width: min(65%, calc(100% - 2em));
-    margin: 0 auto;
+.about-card-title {
+  margin: 0;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 44px;
+  letter-spacing: 1.25px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.about-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-card-body p {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--color-muted);
+}
+
+.about-card-body .about-card-emphasis {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* E. Why join us + stats + CTA */
+.about-join {
+  padding: 96px 128px;
+  background: var(--color-bg);
+}
+
+.about-join-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  max-width: 976px;
+  margin: 0 auto;
+}
+
+.about-join-statement {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-eyebrow {
+  margin: 0 0 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.about-join-heading {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 58px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+.about-join-lead {
+  max-width: 634px;
+  margin: 0 0 8px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--color-text);
+}
+
+.about-join-text {
+  max-width: 634px;
+  margin: 0 0 8px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--color-muted);
+}
+
+.about-join-text:last-child {
+  margin-bottom: 0;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 40px 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.about-stat-value {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 58px;
+  letter-spacing: 1.5px;
+  color: var(--color-gold);
+}
+
+.about-stat-label {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  color: var(--color-muted);
+}
+
+.about-join-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+}
+
+.about-footnote {
+  max-width: 768px;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  color: var(--color-muted);
+}
+
+.about-website-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 15px 33px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+  .about-intro {
+    padding: 64px 24px 56px;
+  }
+  .about-join {
+    padding: 80px 24px;
+  }
+  .about-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 32px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
 }
 
 @media screen and (max-width: 600px) {
-    .about-us-role-n-culture .about-us-section-wrapper {
-        width: 80%;
-        margin: 0 auto;
-    }
-    /* .questions-set {
-        margin: 0 auto;
-        margin-top: 1em;
-    }
-
-    .question-items {
-        font-size: 1.33em;
-        display: block;
-        margin: 0 auto;
-        margin-top: .75em;
-    }
-
-    .question-term{
-        float: left;
-    }
-
-    .question-description {
-        font-size: .60em;
-        float: left;
-        margin-top: .35em;
-        margin-left: .1em;
-    }
-
-    .question-items-special {
-        font-size: 1.33em;
-    }
-
-    .question-description-special {
-        font-size: .8em;
-    } */
-}
-
-@media screen and (max-width: 450px) {
-    /* .question-items {
-        font-size: 1em;
-        display: block;
-        margin: 0 auto;
-        margin-top: 1em;
-    }
-
-    .question-term{
-        float: left;
-    }
-
-    .question-description {
-        font-size: .45em;
-        float: left;
-        margin-top: .60em;
-        margin-left: .1em;
-    }
-
-    .question-items-special {
-        font-size: 1em;
-    }
-
-    .question-description-special {
-        margin-top: 1em;
-        font-size: .6em;
-    } */
-    .about-us-description{
-        font-size: 0.7em;
-    }
-    .about-us-introduction{
-        font-size: 0.7em;
-    }
-    .highlights-description{
-        font-size: 0.8em;
-    }
-    .highlights-heading{
-        font-size: 1.75em;
-    }
+  .about-intro {
+    padding: 48px 16px;
+  }
+  .about-intro-header {
+    margin-bottom: 32px;
+  }
+  .about-heading {
+    font-size: 56px;
+    line-height: 58px;
+  }
+  .about-intro-text,
+  .about-card-body p,
+  .about-join-text {
+    font-size: 15px;
+    line-height: 24px;
+  }
+  .about-card {
+    padding: 25px 21px;
+  }
+  .about-card-title {
+    font-size: 34px;
+    line-height: 38px;
+  }
+  .about-join {
+    padding: 64px 16px;
+  }
+  .about-join-inner {
+    gap: 40px;
+  }
+  .about-join-heading {
+    font-size: 44px;
+    line-height: 46px;
+  }
+  .about-stat-value {
+    font-size: 44px;
+    line-height: 46px;
+  }
 }

@@ -4,9 +4,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <title>
-      IMG Recruitment 2026
+      IMG Recruitment 2027
     </title>
-    <link rel="icon" href="/assets/IMG.png" type="image/ico" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!--Imports-->
@@ -26,19 +26,20 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 
     <!--Stylesheets-->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link href="/css/base.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_hamburger.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_mobile.css" type="text/css" rel="stylesheet" />
     <link href="/css/fix_header.css" type="text/css" rel="stylesheet" />
-    <link href="/css/development.css" type="text/css" rel="stylesheet" />
-    <link href="/css/development_mobile.css" type="text/css" rel="stylesheet" />
-    <link href="/css/development_mobile.css" type="text/css" rel="stylesheet" />
+    <link href="/css/problem_statements.css" type="text/css" rel="stylesheet" />
 
     <!--Javascript-->
     <script type="text/javascript" src="/js/notifications.js"></script>
     <script type="text/javascript" src="/js/base_hamburger.js"></script>
     <script type="text/javascript" src="/js/fix_header.js"></script>
+    <script type="text/javascript" src="/js/reveal.js"></script>
     <script type="text/javascript" src="/js/toggle_overlay.js"></script>
+    <script type="text/javascript" src="/js/card_spotlight.js" defer></script>
 
     <!--Development mode, live reload-->
     <!-- <script type="text/javascript" src="http://livejs.com/live.js"></script> -->
@@ -46,14 +47,14 @@
     <!--Meta tags for social sites, because we know how to use them-->
     <!-- Themes -->
     <!-- Chrome, Firefox OS and Opera -->
-    <meta name="theme-color" content="#293B52" />
+    <meta name="theme-color" content="#101214" />
     <!-- Windows Phone -->
-    <meta name="msapplication-navbutton-color" content="#293B52" />
+    <meta name="msapplication-navbutton-color" content="#101214" />
     <!-- iOS Safari -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="#293B52" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#101214" />
 
     <!-- Facebook -->
-    <meta property="og:title" content="IMG Recruitment 2025" />
+    <meta property="og:title" content="IMG Recruitment 2027" />
     <meta property="og:type" content="Recruitment" />
     <meta
       property="og:image"
@@ -87,7 +88,7 @@
       name="twitter:image"
       content="https://hello.channeli.in/assets/meta_thumbnail.png"
     />
-    <meta name="twitter:title" content="IMG Recruitment 2025" />
+    <meta name="twitter:title" content="IMG Recruitment 2027" />
     <meta name="twitter:url" content="https://hello.channeli.in/design" />
     <meta
       name="twitter:description"
@@ -139,11 +140,10 @@
         <div class="site-navbar-wrapper">
           <div>
             <a href="/" class="site-home-link">
-              <img src="/assets/img-batman-logo.png" class="site-logo" alt="IMG logo" />
+              <img src="/assets/img-logo-gold.svg" class="site-logo" alt="IMG logo" />
               <div class="site-logo-text">
-                Recruitment
-                <br />
-                2026
+                <span class="site-logo-title">Recruitment 2027</span>
+                <span class="site-logo-subtitle">IIT Roorkee</span>
               </div>
             </a>
           </div>
@@ -210,137 +210,67 @@
       </div>
     </nav>
     <div id="overlay" onclick="hideOverlay()"></div>
-    <main class="development design-page">
-      <section class="page-heading-background">
-        <h1 class="page-heading">
-          <div class="heading-text">DESIGN PROBLEM STATEMENTS</div>
-        </h1>
-      </section>
-      
-      <section class="cards-section">
-        <div class="cards-container">
-      
-          <!-- FIRST YEAR CARD -->
-          <div class="design-card gold-card">
-            <div class="card-header">
-            <h2 class="card-title1">FIRST YEAR STUDENTS</h2>
-            </div>
-            <div class="card-body">
-            <p class="card-text1">
-				Create a mythology-inspired digital experience that feels simple, welcoming, and premium, pulling users in with story-driven design and guiding them smoothly from curiosity to action.              </p>
-            </div>
-            <div class="card-footer">
-              <strong class="card-deadline">Deadline - 7 February, 2026 11:59 PM</strong>
-              <a href="https://www.notion.so/Recruitment-Assignment-1Y-Design-2f3aa0bee6e3802fa8fac0620454443e?showMoveTo=true&saveParent=true"
-               target="_blank" class="card-link1">
-              View Problem Statement
-            </a>
-              <a href="https://channeli.in/forminator/forms/82/fill" target="_blank">
-              <button class="submit-button1">Participation Form</button>
-            </a>
-            </div>
-            <img src="/assets/des/orange.svg" class="card-art">
-            <img src="/assets/des/des.svg" class="card-art">
+    <main class="ps-page">
+      <section class="ps-section" aria-labelledby="ps-heading">
+        <div class="ps-container">
+          <h1 class="ps-heading" id="ps-heading">Design<br />Problem Statements</h1>
+          <div class="ps-cards ps-cards--single">
+            <article class="ps-card ps-card--gold has-spotlight">
+              <span class="card-spotlight" aria-hidden="true"></span>
+              <div class="ps-card-top">
+                <h2 class="ps-card-title">Doomsday: The Last Frontier</h2>
+                <p class="ps-card-text">The year is 2045. A catastrophe has reshaped civilisation and only seven countries remain. Step into this new world, choose your path, and design a solution to one of the problems humanity now faces.</p>
+              </div>
+              <div class="ps-card-bottom">
+                <img class="ps-card-emblem" src="/assets/design2027/first-year-emblem.min.svg" alt="Armoured gauntlet crackling with green energy" width="320" height="320" loading="lazy" onerror="this.hidden = true" />
+                <div class="ps-card-actions">
+                  <p class="ps-card-deadline">Deadline - 5 January, 2027 11:59 PM</p>
+                  <div class="ps-card-downloads">
+                    <a class="ps-card-download" href="https://app.notion.com/p/IMG-Winter-Assignment-42e08f1b68ce809495ebf4287d17253c" target="_blank" rel="noopener">View Problem Statement</a>
+                  </div>
+                  <a class="site-cta-button ps-card-cta" href="https://channeli.in/forminator/forms/92/fill" target="_blank" rel="noopener">Submission Form</a>
+                </div>
+              </div>
+            </article>
           </div>
-      
-          <!-- SECOND YEAR CARD -->
-          <div class="design-card rust-card">
-            <div class="card-header">
-            <h2 class="card-title2">SECOND YEAR STUDENTS</h2>
-            </div>
-            <div class="card-body">
-            <p class="card-text2">
-				Create a digital experience that feels simple, welcoming, and premium, pulling users in with story-driven design and guiding them smoothly from curiosity to action.
-            </p>
-            </div>
-            <div class="card-footer">
-              <strong class="card-deadline">Deadline - 7 February, 2026 11:59 PM</strong>
-              <a href="https://www.notion.so/Recruitment-Assignment-2Y-Design-2c8380e0468881f0b70adbb4035b1b91?source=copy_link"
-               target="_blank" class="card-link2">
-              View Problem Statement
+          <div class="discord-cta">
+            <a href="https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ" target="_blank" rel="noopener" class="discord-join-button" onclick="ga('send', 'social', 'WhatsApp', 'join', 'https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ');">
+              <img src="/assets/icons/whatsapp.svg" alt="" class="discord-button-icon" width="16" height="16" />
+              Join WhatsApp
             </a>
-              <a href="https://channeli.in/forminator/forms/82/fill" target="_blank">
-              <button class="submit-button2">Participation Form</button>
-            </a>
-            </div>
-            <img src="/assets/des/des2.svg" class="card-art">
           </div>
-      
         </div>
       </section>
-      
     </main>
     <footer class="site-footer">
-      <div class="site-container">
-        <div class="site-footer-wrapper">
-          <a href="https://discord.gg/md6pZuBE7j" target="_blank" class="discord-join-button" onclick="ga('send', 'social', 'Discord', 'join', 'https://discord.gg/YJHYn9EuqH');">
-            <img src="/assets/social_icons/discord.svg" alt="Discord" class="discord-button-icon" />
-            JOIN DISCORD
+      <div class="site-footer-inner">
+        <div class="sociallinks">
+          <a href="https://img.channeli.in/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG website" onclick="ga('send', 'social', 'IMG Website', 'visit', 'https://img.channeli.in/');">
+            <img src="/assets/social_icons_2027/img.svg" alt="" width="24" height="24" />
           </a>
-          <div class="sociallinks">
-            <a
-              href="https://img.channeli.in/"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'IMG Website', 'visit', 'https://img.channeli.in/');"
-            >
-              <img src="/assets/social_icons/website.svg" alt="website-icon" />
-            </a>
-            <a
-              href="https://www.facebook.com/IMGIITRoorkee/"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'Facebook', 'visit', 'https://www.facebook.com/IMGIITRoorkee/');"
-            >
-              <img src="/assets/social_icons/fb.svg" alt="facebook-icon" />
-            </a>
-            <a
-              href="https://www.instagram.com/img_iitr/"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.instagram.com/img_iitr/');"
-            >
-              <img
-                src="/assets/social_icons/instagram.svg"
-                alt="instagram-icon"
-              />
-            </a>
-            <a
-              href="https://www.youtube.com/user/IMGIITR"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.youtube.com/user/IMGIITR');"
-            >
-              <img
-                src="/assets/social_icons/youtube.svg"
-                alt="youtube-icon"
-              />
-            </a>
-            <a
-              href="https://github.com/IMGIITRoorkee"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'GitHub', 'visit', 'https://github.com/IMGIITRoorkee');"
-            >
-              <img src="/assets/social_icons/github.svg" alt="github-icon" />
-            </a>
-            <a
-              href="https://discord.gg/md6pZuBE7j"
-              class="sociallink"
-              target="_blank"
-              onclick="ga('send', 'social', 'Discord', 'visit', 'https://discord.gg/md6pZuBE7j');"
-            >
-              <img src="/assets/social_icons/discord.svg" alt="discord-icon" />
-            </a>
-          </div>
-		  <div class="made-with-heart">
-			Made with <span style="color: red;">&hearts;</span> by Information Management Group
-		  </div>
+          <a href="https://www.facebook.com/IMGIITRoorkee/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Facebook" onclick="ga('send', 'social', 'Facebook', 'visit', 'https://www.facebook.com/IMGIITRoorkee/');">
+            <img src="/assets/social_icons_2027/facebook.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.instagram.com/img_iitr/" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Instagram" onclick="ga('send', 'social', 'Instagram', 'visit', 'https://www.instagram.com/img_iitr/');">
+            <img src="/assets/social_icons_2027/instagram.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://www.youtube.com/user/IMGIITR" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on YouTube" onclick="ga('send', 'social', 'YouTube', 'visit', 'https://www.youtube.com/user/IMGIITR');">
+            <img src="/assets/social_icons_2027/youtube.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://github.com/IMGIITRoorkee" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on GitHub" onclick="ga('send', 'social', 'GitHub', 'visit', 'https://github.com/IMGIITRoorkee');">
+            <img src="/assets/social_icons_2027/github.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://discord.gg/md6pZuBE7j" class="sociallink" target="_blank" rel="noopener" aria-label="IMG on Discord" onclick="ga('send', 'social', 'Discord', 'visit', 'https://discord.gg/md6pZuBE7j');">
+            <img src="/assets/social_icons_2027/discord.svg" alt="" width="20" height="20" />
+          </a>
+          <a href="https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ" class="sociallink" target="_blank" rel="noopener" aria-label="IMG WhatsApp community" onclick="ga('send', 'social', 'WhatsApp', 'join', 'https://chat.whatsapp.com/Lg5Sym1M4qjKyUqYezOiCQ');">
+            <img src="/assets/social_icons_2027/whatsapp.svg" alt="" width="20" height="20" />
+          </a>
         </div>
-      </div>
-
-      <div class="footer-decoration">
-        <img src="/assets/home2025/footer.svg" alt="Footer decoration" class="footer-decoration-image" />
+        <p class="made-with-heart">
+          Made with <img class="made-with-heart-icon" src="/assets/social_icons_2027/heart.svg" alt="love" width="14" height="14" /> by
+          <a href="https://img.channeli.in/" target="_blank" rel="noopener">Information Management Group</a>
+        </p>
       </div>
     </footer>
   </body>
