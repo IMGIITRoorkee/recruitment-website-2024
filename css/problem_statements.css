@@ -354,7 +354,7 @@
 }
 
 .ps-card-download {
-  flex: 1 1 0;
+  flex: 1 1 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -376,4 +376,24 @@
 .ps-card-download:focus-visible {
   background-color: var(--color-gold);
   color: var(--color-bg);
+}
+
+/* Small phones: stack the emblem above the actions so nothing gets cut off */
+@media screen and (max-width: 600px) {
+  .ps-card-bottom {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+  .ps-card-emblem {
+    align-self: center;
+  }
+  .ps-card-actions {
+    align-items: stretch;
+    text-align: left;
+  }
+  .ps-card-download {
+    white-space: normal;
+    text-align: center;
+  }
 }

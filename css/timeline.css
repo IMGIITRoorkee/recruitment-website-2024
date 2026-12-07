@@ -285,3 +285,87 @@
   border-bottom-width: 2px;
   border-bottom-right-radius: 2px;
 }
+
+/* ---------- Scroll-linked gold fill (js/timeline_progress.js) ---------- */
+.tl-track--animated::before {
+  opacity: 0.3;
+  background: var(--color-border);
+}
+
+.tl-track--animated::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%) scaleY(var(--tl-progress, 0));
+  transform-origin: top;
+  background: linear-gradient(180deg, var(--color-green) 0%, var(--color-gold) 50%, var(--color-crimson) 100%);
+  box-shadow: 0 0 10px rgba(198, 165, 106, 0.55);
+  transition: transform 0.15s linear;
+  pointer-events: none;
+}
+
+.tl-track--animated .tl-medallion {
+  transition: border-color 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+}
+
+.tl-track--animated .tl-stage:not(.is-reached):not(.is-active) .tl-medallion {
+  filter: grayscale(0.7) brightness(0.7);
+}
+
+.tl-track--animated .tl-stage.is-reached:not(.is-active) .tl-medallion {
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 4px rgba(35, 77, 64, 0.4), 0 0 18px rgba(198, 165, 106, 0.35);
+}
+
+/* ---------- Active stage pulse ---------- */
+.tl-stage.is-active .tl-medallion {
+  animation: tl-active-pulse 2.4s ease-out infinite;
+}
+
+.tl-pill-dot {
+  animation: tl-dot-blink 2.4s ease-in-out infinite;
+}
+
+@keyframes tl-active-pulse {
+  0% {
+    box-shadow: 0 0 0 4px rgba(35, 77, 64, 0.5), 0 0 0 4px rgba(198, 165, 106, 0.6);
+  }
+  70%, 100% {
+    box-shadow: 0 0 0 4px rgba(35, 77, 64, 0.5), 0 0 0 20px rgba(198, 165, 106, 0);
+  }
+}
+
+@keyframes tl-dot-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@media screen and (max-width: 900px) {
+  .tl-track--animated::after {
+    left: 36px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .tl-track--animated::after {
+    left: 28px;
+  }
+  @keyframes tl-active-pulse {
+    0% {
+      box-shadow: 0 0 0 3px rgba(35, 77, 64, 0.5), 0 0 0 3px rgba(198, 165, 106, 0.6);
+    }
+    70%, 100% {
+      box-shadow: 0 0 0 3px rgba(35, 77, 64, 0.5), 0 0 0 14px rgba(198, 165, 106, 0);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-stage.is-active .tl-medallion,
+  .tl-pill-dot {
+    animation: none;
+  }
+}

@@ -20,17 +20,15 @@
     .site-footer {
         padding: 40px 0;
     }
-    /* keep the floating music button clear of the attribution line */
-    main.home + .site-footer {
-        padding-bottom: 88px;
-    }
     .sociallinks {
-        gap: 20px;
+        gap: 4px;
     }
-    .audio-button {
-        right: 16px;
-        bottom: 16px;
-        width: 44px;
-        height: 44px;
+    .sociallink {
+        width: 36px;
+        height: 36px;
+    }
+    .site-footer-inner {
+        padding-left: 16px;
+        padding-right: 16px;
     }
 }
