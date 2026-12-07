@@ -511,3 +511,11 @@
 }
 
 
+
+/* The figure sits ~6% right of centre inside the artwork; nudge it back
+   when the image is centred on its own row (tablet and phone). */
+@media screen and (max-width: 1024px) {
+  .hero-visual-image {
+    translate: -6% 0;
+  }
+}
