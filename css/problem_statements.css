@@ -146,6 +146,10 @@
   transition: transform 0.4s ease;
 }
 
+.ps-card-emblem[hidden] {
+  display: none;
+}
+
 .ps-card:hover .ps-card-emblem {
   transform: scale(1.05) rotate(-2deg);
 }
@@ -261,4 +265,15 @@
     font-size: 15px;
     line-height: 22px;
   }
+}
+
+/* Development page: emblem on the right, actions left-aligned */
+.ps-card-bottom--emblem-right {
+  flex-direction: row-reverse;
+}
+
+.ps-card-bottom--emblem-right .ps-card-actions {
+  align-items: flex-start;
+  margin-right: auto;
+  text-align: left;
 }
