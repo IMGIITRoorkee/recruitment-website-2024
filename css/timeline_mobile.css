@@ -1,60 +1,87 @@
-.timeline-mobile{
+/* Timeline: spine moves to the left, cards stack to its right */
+@media screen and (max-width: 900px) {
+  .timeline-section {
+    padding: 64px 24px;
+  }
+
+  .tl-inner {
+    padding: 0;
+  }
+
+  .tl-header {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin-bottom: 40px;
+  }
+
+  .tl-heading {
+    font-size: 44px;
+    line-height: 46px;
+  }
+
+  .tl-track {
+    gap: 32px;
+  }
+
+  .tl-track::before {
+    left: 36px;
+  }
+
+  .tl-stage {
+    grid-template-columns: 72px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .tl-stage--left .tl-node,
+  .tl-stage--right .tl-node {
+    grid-column: 1;
+    grid-row: 1;
+    height: auto;
+  }
+
+  .tl-stage--left .tl-card,
+  .tl-stage--right .tl-card {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .tl-connector,
+  .tl-node::after {
     display: none;
-    text-align: center;
-    margin: 0 auto;
+  }
+
+  .tl-medallion {
+    width: 72px;
+    height: 72px;
+  }
 }
 
-.event-heading-mobile {
-    font-family: Nunito Sans;
-    font-weight: bold;
-    font-size: 0.65rem;
-    line-height: 1rem;
-    color: #ffffff;
-    text-align: center;
-}
+@media screen and (max-width: 600px) {
+  .timeline-section {
+    padding: 56px 16px;
+  }
 
-.event-date-mobile {
-    font-family: Nunito Sans;
-    font-weight: normal;
-    font-size: 0.65rem;
-    line-height: 1rem;
-    color: #ffffff;
-    text-align: center;
-}
+  .tl-track::before {
+    left: 28px;
+  }
 
-.event-connect {
-    height: 80px;
-    width:5px;
-    background-color: #DDDDDD;
-    display:block;
-    margin: 0 auto;
+  .tl-stage {
+    grid-template-columns: 56px minmax(0, 1fr);
+    column-gap: 12px;
+  }
 
-}
-.event-ongoing {
-    height:80px;
-    width:5px;
-    background: #dddddd;
-    background: linear-gradient(180deg, #55BCBF 0%, #55BCBF 60%, rgba(221,221,221,1) 60%, rgba(221,221,221,1) 100%);
-    display:block;
-    margin: 0 auto;
-}
-.event-complete {
-    height: 80px;
-    width:5px;
-	/* border : 1px solid #; */
-    background-color: #55BCBF;
-    display:block;
-    margin: 0 auto;
-}
+  .tl-medallion {
+    width: 56px;
+    height: 56px;
+    box-shadow: 0 0 0 3px rgba(35, 77, 64, 0.3);
+  }
 
-@media screen and (max-width: 1221px) {
-    .timeline-desktop{
-        display: none;
-}
-    .timeline-mobile{
-        display:block;
-    }
-    .timeline-heading {
-        margin-bottom: 1em;
-    }
+  .tl-card {
+    padding: 17px;
+  }
+
+  .tl-card-title {
+    font-size: 18px;
+    line-height: 26px;
+  }
 }

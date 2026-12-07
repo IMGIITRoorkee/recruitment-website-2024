@@ -13,13 +13,6 @@
         width: 80%;
         margin: 0 auto;
     }
-    .timeline-container {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        width: 80%;
-        margin: 0 auto;
-    }
     .updates-section {
         display: flex;
         flex-direction: column;
