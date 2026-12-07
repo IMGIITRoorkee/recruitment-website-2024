@@ -344,3 +344,36 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Download PS / Download Starter Kit buttons above the submission form */
+.ps-card-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-self: stretch;
+}
+
+.ps-card-download {
+  flex: 1 1 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-gold);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ps-card-download:hover,
+.ps-card-download:focus-visible {
+  background-color: var(--color-gold);
+  color: var(--color-bg);
+}
