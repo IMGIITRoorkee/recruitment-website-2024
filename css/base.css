@@ -225,158 +225,6 @@ nav.site-navbar > .site-container {
   border: none;
 }
 
-footer {
-  background-color: var(--color-bg);
-  z-index: 0;
-  width: 100%;
-  position: relative;
-}
-
-.footer-content {
-  display: flex;
-  gap: 2em;
-  padding: 2em 0;
-  align-items: flex-start;
-}
-
-.footer-column-decoration {
-  flex-shrink: 0;
-  width: 50px;
-  display: flex;
-  height: 50px;
-  justify-content: center;
-  padding: 0 1em;
-}
-
-.footer-column-image {
-  width: 100%;
-  height: auto;
-  max-width: 100px;
-}
-
-.footer-main {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  padding: 0;
-  width: 100%;
-}
-
-.footer-harp {
-  transform: scaleX(-1);
-  scale: 0.14;
-  position: absolute; 
-  right: -14.6em;
-  bottom: -36.3em;
-  /* width: clamp(110px, 16vw, 210px); */
-  height: auto;
-  z-index: -1;
-  pointer-events: none;
-}
-
-.footer-decoration {
-  width: 100vw;
-  max-width: 100%;
-  overflow: hidden;
-  background-color: var(--color-bg);
-  height: 50px;
-  line-height: 0;
-  margin: 0;
-  padding: 0;
-  position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
-}
-
-.footer-decoration-image {
-  width: 100%;
-  height: 50px;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-  margin: 0;
-  padding: 0;
-}
-
-.site-footer-wrapper {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1.5em;
-  font-family: Inter;
-  padding: 1.5em 0 2.5em;
-}
-
-.discord-join-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  background: #F2C94C;
-  color: #000000;
-  padding: 0.75rem 1.5rem;
-  border-radius: 8px;
-  text-decoration: none;
-  font-family: 'funnel display';
-  font-weight: bold;
-  font-size: 0.9rem;
-  text-transform: uppercase;
-  transition: background 0.3s;
-  cursor: pointer;
-  margin-top: -4em;
-}
-
-.discord-join-button:hover {
-  background: #E5B83A;
-}
-
-.discord-button-icon {
-  width: 1.2rem;
-  height: 1.2rem;
-  filter: brightness(0);
-}
-
-.site-footer-wrapper .navlink {
-  color: #C9A227 !important;
-}
-
-.sociallinks {
-  z-index: 5;
-  display: grid;
-  grid-column-gap: 0.5em;
-  grid-auto-flow: column;
-  color: #C9A227;
-}
-
-.sociallink {
-  text-decoration: none;
-  text-transform: uppercase;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.sociallink:hover{
-  transition-duration: 0.3s;
-  color: #F83048
-}
-.sociallink img {
-  width: 0.65em;
-}
-
-.sociallink img[src="/assets/social_icons/fb.svg"] {
-  width: 0.5em;
-}
-
-.sociallink img[src="/assets/social_icons/website.svg"] {
-  width: 1em;
-}
-
-
 /* Pages related CSS */
 
 .page-heading-background {
@@ -583,14 +431,6 @@ footer {
   color: #FFFFFF;
 }
 
-.made-with-heart{
-  z-index: 5;
-	font-family: 'Funnel Display';
-	font-size: 0.7em;
-  color : #C9A227;
-  white-space: nowrap;
-}
-
 @media screen and (max-width: 450px) {
   .page-title {
     font-size: 1.5rem;
@@ -601,10 +441,6 @@ footer {
     font-size: 1.5em;
   }
 
-	.site-footer-wrapper{
-		flex-direction: column;
-		gap:15px;
-	}
 }
 
 @font-face {
@@ -638,26 +474,139 @@ footer {
 
 } */
 
+/* ---------- G. Footer ---------- */
+.site-footer {
+  position: relative;
+  padding: 49px 0 48px;
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border);
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.sociallinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.sociallink {
+  display: flex;
+  border-radius: 4px;
+  opacity: 0.9;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sociallink:hover,
+.sociallink:focus-visible {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.sociallink img {
+  display: block;
+}
+
+.made-with-heart {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.made-with-heart-icon {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+}
+
+.made-with-heart a {
+  color: var(--color-gold);
+  text-decoration: none;
+}
+
+.made-with-heart a:hover {
+  text-decoration: underline;
+}
+
+/* Join Discord CTA (design & development pages) */
+.discord-cta {
+  display: flex;
+  justify-content: center;
+  padding: 8px 24px 80px;
+}
+
+.discord-join-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 33px;
+  background: var(--color-green);
+  border: 1px solid var(--color-green-border);
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-text);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.discord-join-button:hover {
+  background: #2c6352;
+  border-color: var(--color-gold);
+}
+
+.discord-button-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Floating music toggle (home page) */
 .audio-button {
   position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background-color: #FFDD61;
-  border-radius: 50%;
-  padding: 10px;
-  cursor: pointer;
-  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+  right: 24px;
+  bottom: 24px;
   z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  box-sizing: border-box;
+  border: 1px solid rgba(198, 165, 106, 0.6);
+  border-radius: 50%;
+  background: var(--color-gold);
+  box-shadow: 0 0 0 4px rgba(35, 77, 64, 0.35), 0 8px 24px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.audio-button:hover {
+  transform: scale(1.06);
 }
 
 .audio-button img {
-  width: 30px;
-  height: 30px;
+  width: 22px;
+  height: 22px;
 }
 
-.home-footer-harp {
-  /* custom styles only for this harp */
-  /* add overrides here */
-  position: absolute;
-  bottom: 1.9em;
-}
