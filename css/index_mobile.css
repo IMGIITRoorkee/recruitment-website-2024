@@ -1,18 +1,5 @@
 @media screen and (max-width: 1208px) {
-    .why-img-illustration {
-        display: none;
-    }
-    .why-img-section {
-        margin-top: 5em;
-    }
 
-    .why-img-wrapper {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        width: 80%;
-        margin: 0 auto;
-    }
     .updates-section {
         display: flex;
         flex-direction: column;
