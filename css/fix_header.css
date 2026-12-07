@@ -1,18 +1,10 @@
+/* The navbar is position: sticky (see base.css), so these scroll-state
+   classes only adjust the shadow; colours stay on the dark theme. */
 .sticky {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    border-color:1px #e7e7e7;
-    background-color: #fff;
-    box-shadow:  10px 11px 34px -10px rgba(0,0,0,0.06)!important;
-    padding: 0px;
-    height: 1em;
-    min-height: 3.25em;
-    z-index: 8;
+    box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.6) !important;
 }
 
 .initial {
     top: 0;
-    background-color: #fff;
     z-index: 8;
 }

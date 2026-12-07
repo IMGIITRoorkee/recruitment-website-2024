@@ -7,11 +7,11 @@
     <!--Meta tags for social sites, because we know how to use them-->
     <!-- Themes -->
     <!-- Chrome, Firefox OS and Opera -->
-    <meta name="theme-color" content="#293B52" />
+    <meta name="theme-color" content="#101214" />
     <!-- Windows Phone -->
-    <meta name="msapplication-navbutton-color" content="#293B52" />
+    <meta name="msapplication-navbutton-color" content="#101214" />
     <!-- iOS Safari -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="#293B52" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#101214" />
 
     <!-- Facebook -->
     <meta property="og:title" content="IMG Recruitment 2026" />
@@ -75,6 +75,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 
     <!--Stylesheets-->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link href="/css/base.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_hamburger.css" type="text/css" rel="stylesheet" />
     <link href="/css/base_mobile.css" type="text/css" rel="stylesheet" />
@@ -138,11 +139,10 @@
         <div class="site-navbar-wrapper">
           <div>
             <a href="/" class="site-home-link">
-              <img src="/assets/img-batman-logo.png" class="site-logo" alt="IMG logo" />
+              <img src="/assets/img-logo-gold.svg" class="site-logo" alt="IMG logo" />
               <div class="site-logo-text">
-                Recruitment
-                <br />
-                2026
+                <span class="site-logo-title">Recruitment 2027</span>
+                <span class="site-logo-subtitle">IIT Roorkee</span>
               </div>
             </a>
           </div>
@@ -194,55 +194,50 @@
     </nav>
     <div id="overlay" onclick="hideOverlay()"></div>
     <main class="home">
-      <section class="coloured-container">
-        <div class="site-container">
-          <div class="main-container">
-            <div class="illustration-container">
-              <img
-                class="illustration-container-image"
-                src="/assets/home2025/greek.svg"
-              />
+      <section class="hero">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <div class="hero-kicker">
+              <span class="hero-status">
+                <span class="hero-status-dot" aria-hidden="true"></span>
+                Marvel: The Multiverse is calling
+              </span>
             </div>
-            <div class="design-information-container">
-              <h1 class="main-page-heading">
-                <div class="heading-background-box"></div>
-                <div class="heading-text">DESIGN</div>
-              </h1>
-              <div class="heading-information">
-					Join us in shaping iconic digital experiences, where every interface and interaction is crafted to perfection. From
-					wireframes to final deployment, collaborate with developers to design intuitive, user-centric products that leave a
-					lasting impact.
-              </div>
-              <a href="/design/">
-                <button
-                  class="site-cta-button"
-                  onclick="ga('send', 'event', 'Inner Redirect', 'change page design', 'Redirect to Design');"
-                >
-                  How to Join?
-                </button>
-              </a>
+            <div class="hero-division">
+              <h1 class="hero-heading">Design</h1>
+              <p class="hero-text">
+                Join us in shaping iconic digital experiences, where every interface and interaction is crafted to
+                perfection. From wireframes to final deployment, collaborate with developers to design intuitive,
+                user-centric products that leave a lasting impact.
+              </p>
+              <a
+                href="/design/"
+                class="site-cta-button hero-cta"
+                onclick="ga('send', 'event', 'Inner Redirect', 'change page design', 'Redirect to Design');"
+              >How to Join?</a>
             </div>
-            <div class="development-information-container">
-              <h1 class="main-page-heading">
-                <div class="heading-background-box"></div>
-                <div class="heading-text">DEVELOPMENT</div>
-              </h1>
-              <div class="heading-information">
-                Join us to work on the development of the institute’s official
-                website and the campus’ omnipotent intranet portal, Channel-i,
-                all while exploring the recent technologies in a variety of
-                fields.
-
-              </div>
-              <a href="/development/">
-                <button
-                  class="site-cta-button"
-                  onclick="ga('send', 'event', 'Inner Redirect', 'change page development', 'Redirect to Development');"
-                >
-                  How to Join?
-                </button>
-              </a>
+            <div class="hero-division hero-division-divided">
+              <h2 class="hero-heading">Development</h2>
+              <p class="hero-text">
+                Join us to work on the development of the institute’s official website and the campus’ omnipotent
+                intranet portal, Channel-i, all while exploring the recent technologies in a variety of fields.
+              </p>
+              <a
+                href="/development/"
+                class="site-cta-button hero-cta"
+                onclick="ga('send', 'event', 'Inner Redirect', 'change page development', 'Redirect to Development');"
+              >How to Join?</a>
             </div>
+          </div>
+          <div class="hero-visual">
+            <img
+              class="hero-visual-image"
+              src="/assets/home2027/hero-sentinel.png"
+              alt="Hooded armoured sentinel reaching out from a dark emerald backdrop"
+              width="474"
+              height="787"
+            />
           </div>
         </div>
       </section>

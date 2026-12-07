@@ -15,17 +15,19 @@
     height: 100%;
     position: fixed;
     right: 0;
+    top: var(--nav-height);
     width: 250px;
-    margin-top: 54px;
+    margin-top: 0 !important;
     transform: translateX(250px);
     transition: transform 250ms ease-in-out;
-    background: #1C213A;
+    background: var(--color-surface);
+    border-left: 1px solid var(--color-border);
     z-index: 4;
 }
 .sidebarMenuInner{
     margin:0;
     padding:0;
-    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    border-top: 1px solid var(--color-border);
 }
 .sidebarMenuInner li{
     list-style: none;
@@ -34,7 +36,7 @@
     font-weight: bold;
     padding: 5px 20px;
     cursor: pointer;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    border-bottom: 1px solid var(--color-border);
 }
 .sidebarMenuInner li span{
     display: block;
@@ -42,9 +44,9 @@
     color: rgba(255, 255, 255, 0.50);
 }
 .sidebarMenuInner li a{
-    color: #fff;
+    color: var(--color-muted);
     text-transform: uppercase;
-    font-size: 16px;
+    font-size: 14px;
     cursor: pointer;
     text-decoration: none;
 }
@@ -73,15 +75,15 @@ input[type=checkbox] {
     height: 22px;
     width: 22px;
     margin-top: -6px;
-	color:#FFFFFF;
+	color: var(--color-gold);
 }
 .spinner {
     transition: all 0.3s;
     box-sizing: border-box;
     position: absolute;
-    height: 3px;
+    height: 2px;
     width: 100%;
-    background-color: #EEEEEE;
+    background-color: var(--color-gold);
 }
 .horizontal {
     transition: all 0.3s;
@@ -130,13 +132,13 @@ input[type=checkbox]:checked ~ .sidebarIconToggle > .diagonal.part-2 {
         display: grid;
     }
     .navlink[selected='True'] {
-        color: #FFDD61;
+        color: var(--color-gold);
     }
 }
 
 @media screen and (min-width: 601px) {
     .navlinks-horizontal {
-        display: grid;
+        display: flex;
     }
     .navlinks-mobile {
         display: none;
