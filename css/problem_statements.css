@@ -277,3 +277,70 @@
   margin-right: auto;
   text-align: left;
 }
+
+/* Eyebrow label above each problem statement title */
+.ps-card-eyebrow {
+  margin: 0 0 -8px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+/* Design: one problem statement, centred */
+.ps-cards--single {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
+}
+
+/* Development: three problem statements side by side */
+.ps-cards--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.ps-cards--three .ps-card {
+  gap: 32px;
+  padding: 25px;
+}
+
+.ps-cards--three .ps-card-title {
+  font-size: 32px;
+  line-height: 36px;
+}
+
+.ps-cards--three .ps-card-bottom {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+}
+
+.ps-cards--three .ps-card-emblem {
+  width: 112px;
+  height: 112px;
+  align-self: center;
+}
+
+.ps-cards--three .ps-card-actions {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.ps-cards--three .ps-card-cta {
+  align-self: stretch;
+}
+
+@media screen and (max-width: 1024px) {
+  .ps-cards--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .ps-cards--three {
+    grid-template-columns: 1fr;
+  }
+}

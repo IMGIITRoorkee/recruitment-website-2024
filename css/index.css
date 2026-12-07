@@ -123,11 +123,12 @@
 
 .hero-visual-image {
   display: block;
-  width: 412px;
+  width: 448px;
   max-width: 100%;
   height: auto;
-  aspect-ratio: 412 / 684;
-  object-fit: cover;
+  /* fade the artwork's black backdrop into the page */
+  -webkit-mask-image: radial-gradient(ellipse 70% 72% at 50% 48%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 70% 72% at 50% 48%, #000 62%, transparent 100%);
 }
 
 @media screen and (max-width: 1024px) {
